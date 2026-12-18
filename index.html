@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Binnie Clinic 🐰 | Cute STAY-Coded Period Tracker</title>
-<meta name="description" content="Binnie Clinic is a STAY-coded period diary with private flow and symptom tracking, cycle estimates, and a searchable teen-friendly period health library.">
+<meta name="description" content="Binnie Clinic is a cute, STAY-coded period & cycle diary made for Stray Kids fans — log entries, track moods and symptoms, get gentle self-care tips, and see your next period estimate.">
 <link rel="canonical" href="https://binnie-clinic.vercel.app/">
 <meta name="robots" content="index, follow">
 
 <!-- Open Graph / social share preview -->
 <meta property="og:title" content="Binnie Clinic 🐰 — a STAY-coded period diary">
-<meta property="og:description" content="Private period and symptom tracking, cycle estimates, and friendly answers to common period questions.">
+<meta property="og:description" content="A cute period & cycle tracker made for Stray Kids STAYs — mood logging, symptom tracking, self-care tips, and cycle predictions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://binnie-clinic.vercel.app/">
 
@@ -133,77 +133,6 @@
 
   /* ---------- layout ---------- */
   .wrap{ position:relative; z-index:2; max-width:640px; margin:0 auto; padding:38px 20px 70px; }
-  .app-nav{position:fixed;z-index:50;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:8px max(10px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--card) 94%,transparent);border-top:1px solid var(--border);backdrop-filter:blur(14px)}
-  .app-nav button{min-width:0;flex:none;padding:7px 3px;border:0;background:transparent;color:var(--muted);font-size:.72rem;box-shadow:none}
-  .app-nav button[aria-current="page"]{color:var(--accent-dark);background:var(--soft);font-weight:700}
-  .screen-heading{font-family:'Baloo 2',sans-serif;color:var(--accent-dark);margin:18px 0 8px}
-  .calendar-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.calendar-head button{min-width:42px;width:42px;padding:8px}
-  .calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}.calendar-grid .weekday{font-size:.7rem;color:var(--muted);font-weight:600;padding:5px 0}.calendar-day{min-width:0;flex:none;padding:7px 2px;border-radius:12px;background:var(--card);border:1px solid transparent;color:var(--text);font-size:.8rem;box-shadow:none}.calendar-day.period{background:#ffc5d8}.calendar-day.predicted{outline:2px dashed var(--accent);outline-offset:-3px}.calendar-day.today{border-color:var(--accent-dark);font-weight:700}.calendar-day.selected{background:var(--accent-dark);color:#fff}.calendar-legend{font-size:.75rem;color:var(--muted);line-height:1.9;margin-top:12px}
-  .garden-card{margin:12px 0}.garden-note{font-size:.8rem;line-height:1.5;color:var(--muted)}
-  .garden-scene{position:relative;min-height:340px;overflow:hidden;border-radius:22px;border:1px solid var(--border);background:linear-gradient(#dff3ff 0%,#fff2f8 64%,#d8efd8 64%,#a9d6ad 100%);perspective:800px;isolation:isolate}
-  .garden-scene[data-season="stymas"]{background:linear-gradient(#c5dcf0 0%,#edf5ff 62%,#d9eaf1 62%,#aec7d2 100%)}
-  .garden-scene[data-season="love"]{background:linear-gradient(#ffe5f0 0%,#fff1f6 62%,#f6cfdf 62%,#d9b2c9 100%)}
-  .garden-scene[data-season="spring"]{background:linear-gradient(#c8eaff 0%,#fff3fa 62%,#d3ebc9 62%,#9cc990 100%)}
-  .garden-scene[data-season="birthday"]{background:linear-gradient(#d8d2ff 0%,#fff0fb 62%,#e8d6f3 62%,#b4b0dc 100%)}
-  .garden-sun{position:absolute;width:80px;height:80px;border-radius:50%;background:#fff6c8;top:24px;right:40px;box-shadow:0 0 35px #fff6c8;opacity:.85}
-  .garden-tree{position:absolute;left:50%;bottom:25px;transform:translateX(-50%) rotateX(5deg);width:220px;height:255px;filter:drop-shadow(0 10px 10px #536b5733)}
-  .garden-tree::before{content:"";position:absolute;bottom:0;left:calc(50% - 16px);width:32px;height:90px;background:linear-gradient(90deg,#845536,#bd8558,#74462c);border-radius:8px}
-  .garden-crown{position:absolute;left:0;top:0;width:220px;height:210px;background:linear-gradient(130deg,#87c78d,#54a96a 58%,#3d8d59);clip-path:polygon(50% 0,89% 40%,73% 40%,100% 74%,66% 70%,83% 100%,17% 100%,34% 70%,0 74%,27% 40%,11% 40%);filter:drop-shadow(0 8px 4px #2d654455)}
-  .garden-orbit{position:absolute;inset:18px 10px 54px;display:flex;justify-content:center;align-items:center;align-content:center;flex-wrap:wrap;gap:10px;z-index:2;pointer-events:none}
-  .garden-orbit .garden-orb{pointer-events:auto;min-width:54px;width:54px;height:54px;flex:none;padding:0;border-radius:50%;font-size:1.35rem;background:#fffdf4;border:2px solid #f1c36d;box-shadow:0 4px 12px #4c52602a;transform:translateZ(20px)}
-  .garden-orbit .garden-orb img{width:100%;height:100%;object-fit:contain;padding:1px}
-  .garden-orb:hover{transform:translateY(-4px) translateZ(20px)}
-  .garden-world-status{position:absolute;z-index:3;bottom:8px;left:10px;right:10px;text-align:center;font-size:.75rem;color:#355443;background:#ffffffc9;padding:6px;border-radius:12px}
-  .garden-collections{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
-  .garden-collection{min-width:0;flex:none;padding:8px 3px;background:var(--card);color:var(--text);border:1px solid var(--border);font-size:.68rem;line-height:1.25}
-  .garden-collection.active{background:var(--soft);border-color:var(--accent-dark);color:var(--accent-dark)}
-  .garden-collection .animal{display:block;font-size:1.25rem;margin-bottom:3px}
-  .garden-public-list,.garden-private-list,.garden-mod-list{display:grid;gap:8px;margin:10px 0}
-  .garden-item{padding:11px;border-radius:15px;background:var(--soft);border:1px solid var(--border);font-size:.82rem;line-height:1.45;overflow-wrap:anywhere}
-  .garden-item .garden-item-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
-  .garden-item-actions button{min-width:0;flex:0 1 auto;padding:7px 10px;font-size:.72rem}
-  .garden-status{padding:10px 12px;border-radius:12px;background:var(--soft);font-size:.82rem;line-height:1.5;margin:10px 0}
-  .garden-compose[hidden],.garden-mod-panel[hidden]{display:none!important}
-  .garden-choice-row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-  .garden-choice{min-width:0;flex:1 1 22%;padding:7px 3px;background:var(--card);color:var(--text);border:1px solid var(--border);font-size:.72rem}
-  .garden-choice[aria-pressed="true"]{background:var(--soft);border:2px solid var(--accent-dark)}
-  .garden-profile-settings{display:grid;gap:8px;margin:12px 0}
-  .garden-profile-settings label{display:flex;gap:10px;align-items:center;font-size:.82rem}
-  .garden-profile-settings input{width:auto}
-  .garden-warning{padding:11px;border:1px solid #d69836;background:#fff8e9;border-radius:12px;font-size:.78rem;line-height:1.5}
-  .tree-personalizer{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0}
-  .tree-color-row{display:flex;align-items:center;gap:12px;padding:11px 13px;border:1px solid var(--border);border-radius:16px;background:var(--card)}
-  .tree-color-row input[type=color]{width:48px;height:42px;padding:2px;flex:none;border-radius:12px;cursor:pointer}
-  .tree-backdrop-picker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
-  .tree-backdrop-choice{position:relative;min-width:0;height:74px;padding:0;border:2px solid transparent;border-radius:13px;overflow:hidden;background-size:cover;background-position:center;box-shadow:none}
-  .tree-backdrop-choice span{position:absolute;left:3px;right:3px;bottom:3px;padding:3px 2px;border-radius:8px;background:#ffffffdd;color:#271c22;font-size:.6rem;line-height:1.1}
-  .tree-backdrop-choice[aria-pressed="true"]{border-color:var(--accent-dark);box-shadow:0 0 0 2px var(--card)}
-  .personal-tree-scene{position:relative;min-height:540px;height:min(76vh,720px);overflow:hidden;border:1px solid #ffffff70;border-radius:24px;background-size:cover;background-position:center;isolation:isolate;perspective:1000px;box-shadow:0 18px 38px #281a2a29}
-  .personal-tree-scene::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0713241c,#21182715 60%,#110d171c);z-index:-1}
-  .personal-tree-title{position:absolute;z-index:5;top:12px;left:12px;right:12px;text-align:center;color:white;font-weight:800;font-size:1.25rem;text-shadow:0 2px 9px #21101f}
-  .tree-ground{position:absolute;width:84%;height:12%;left:8%;bottom:4%;border:7px solid #d9b75f9c;border-radius:50%;transform:rotateX(65deg);box-shadow:0 9px 20px #170f1c70,inset 0 0 0 5px #f3d88760}
-  .fluffy-tree{--tree-color:#168950;position:absolute;left:50%;bottom:8%;width:min(78%,390px);height:76%;transform:translateX(-50%) rotateY(-5deg);filter:drop-shadow(0 16px 12px #10151c5e)}
-  .fluffy-tree .tree-trunk{position:absolute;left:43%;bottom:0;width:14%;height:17%;border-radius:12px 12px 7px 7px;background:linear-gradient(90deg,#57331f,#9c6941 45%,#694127);box-shadow:inset -8px 0 9px #3a211c66}
-  .tree-tier{position:absolute;left:50%;transform:translateX(-50%);width:var(--tier-width);height:var(--tier-height);bottom:var(--tier-bottom);border-radius:48% 48% 24% 24% / 28% 28% 22% 22%;clip-path:polygon(50% 0,55% 9%,63% 11%,67% 19%,76% 22%,80% 32%,90% 34%,92% 47%,100% 51%,94% 64%,97% 74%,83% 78%,78% 91%,63% 87%,56% 100%,44% 100%,37% 87%,22% 91%,17% 78%,3% 74%,6% 64%,0 51%,10% 47%,12% 34%,22% 32%,24% 22%,33% 19%,37% 11%,45% 9%);background:radial-gradient(ellipse at 40% 24%,color-mix(in srgb,var(--tree-color),white 50%) 0%,transparent 34%),radial-gradient(ellipse at 70% 55%,color-mix(in srgb,var(--tree-color),white 16%) 0%,transparent 48%),radial-gradient(ellipse at 35% 75%,color-mix(in srgb,var(--tree-color),black 19%) 0%,transparent 48%),linear-gradient(110deg,color-mix(in srgb,var(--tree-color),black 19%),var(--tree-color) 40%,color-mix(in srgb,var(--tree-color),white 15%) 72%,color-mix(in srgb,var(--tree-color),black 17%));box-shadow:inset 0 -12px 13px #173c2c38,0 8px 8px #10271960}
-  .tree-tier::after{content:"";position:absolute;inset:8% 7% 22%;border-radius:inherit;background:radial-gradient(ellipse at 20% 48%,#ffffff40 0 1px,transparent 3px),radial-gradient(ellipse at 72% 24%,#ffffff3d 0 1px,transparent 3px),radial-gradient(ellipse at 57% 70%,#091e1738 0 2px,transparent 4px),radial-gradient(ellipse at 35% 82%,#ffffff2b 0 1px,transparent 3px);background-size:23px 19px,31px 25px,20px 22px,17px 21px;filter:blur(.25px)}
-  .tree-tier.t1{--tier-width:42%;--tier-height:23%;--tier-bottom:59%}.tree-tier.t2{--tier-width:58%;--tier-height:25%;--tier-bottom:43%}.tree-tier.t3{--tier-width:76%;--tier-height:26%;--tier-bottom:26%}.tree-tier.t4{--tier-width:100%;--tier-height:29%;--tier-bottom:8%}
-  .tree-topper{position:absolute;z-index:3;left:50%;top:0;transform:translateX(-50%);font-size:clamp(2.2rem,9vw,3.4rem);filter:drop-shadow(0 4px 8px #fff2a8);animation:treeTwinkle 2.6s ease-in-out infinite}
-  @keyframes treeTwinkle{0%,100%{transform:translateX(-50%) scale(1);filter:drop-shadow(0 3px 7px #fff2a8)}50%{transform:translateX(-50%) scale(1.12);filter:drop-shadow(0 4px 15px #fff6c9)}}
-  .tree-garland{position:absolute;z-index:2;left:12%;right:12%;top:23%;height:57%;border:3px dotted #ffe9a4;border-left-color:transparent;border-top-color:transparent;border-radius:50%;transform:rotate(-22deg);filter:drop-shadow(0 0 6px #fff3b2)}
-  .tree-ornaments{position:absolute;z-index:4;inset:9% 9% 11%;pointer-events:none}
-  .tree-ornament{position:absolute;width:clamp(54px,18vw,88px);height:clamp(54px,18vw,88px);object-fit:contain;filter:drop-shadow(0 5px 5px #0f101a70);animation:ornamentFloat 4s ease-in-out infinite alternate}
-  .tree-ornament:nth-child(odd){animation-delay:-1.7s}.tree-empty-note{position:absolute;z-index:5;left:7%;right:7%;bottom:6%;text-align:center;color:white;font-size:.76rem;text-shadow:0 2px 7px #16111b;background:#17111a65;border-radius:12px;padding:7px}
-  @keyframes ornamentFloat{from{transform:translateY(0) rotate(-4deg)}to{transform:translateY(-4px) rotate(4deg)}}
-  @media(max-width:480px){.tree-backdrop-choice{height:64px}.personal-tree-scene{min-height:510px;height:68vh}.fluffy-tree{width:88%}.tree-ornament{width:clamp(48px,16vw,68px);height:clamp(48px,16vw,68px)}}
-  #gardenTurnstile{margin:10px 0}
-  @media(max-width:480px){.garden-collections{grid-template-columns:repeat(4,minmax(0,1fr))}.garden-scene{min-height:300px}.garden-tree{transform:translateX(-50%) scale(.9);transform-origin:bottom center}}
-  .library-search{margin:8px 0 12px}.library-cats,.library-list{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.library-cats button,.library-list button{min-width:0;flex:0 1 auto;padding:8px 11px;font-size:.78rem}.library-list button{background:var(--card);color:var(--text);border:1px solid var(--border)}.article-card{margin-top:14px}.article-card h3{margin:8px 0;color:var(--accent-dark)}.article-card p{line-height:1.55}.article-card li{margin:5px 0;line-height:1.5}.article-meta{font-size:.72rem;color:var(--muted)}.article-helpful{min-width:0;padding:8px 12px;font-size:.78rem}
-  .flow-row{display:flex;gap:8px;align-items:center}.flow-row>*{flex:1}.insight-bars{display:grid;gap:8px}.insight-row{display:grid;grid-template-columns:105px 1fr 30px;gap:8px;align-items:center;font-size:.8rem}.insight-track{height:10px;border-radius:9px;background:var(--soft);overflow:hidden}.insight-fill{height:100%;background:var(--accent);border-radius:9px}.checklist label{display:flex;gap:10px;align-items:center;padding:9px;border-bottom:1px solid var(--border)}.checklist input{width:auto}.muted-copy{font-size:.8rem;color:var(--muted);line-height:1.5}
-  .tab-screen[data-tab]{display:none!important}.tab-screen[data-tab].tab-visible{display:block!important}
-  #entriesCard:not([style*="display: block"]),#installCard:not([style*="display: flex"]){display:none!important}
-  body.high-contrast{--pink-text:#24111a;--pink-muted:#573547;--pink-border:#a52c5d;--dark-text:#fff;--dark-muted:#f1c8d6;--dark-border:#d77d9e}
-  body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-  @media(max-width:480px){.wrap{padding:24px 14px 90px}.app-nav button{font-size:.66rem}.calendar-grid{gap:3px}.calendar-day{padding:7px 1px}}
 
   .title{
     font-family:'Baloo 2', sans-serif; font-weight:800;
@@ -558,7 +487,36 @@
     font-family:'Courier New', monospace; font-weight:700; color:#7A2E52; letter-spacing:.5px;
     font-size:10px; font-size:2.7cqw;
   }
+
+  /* ===== Calendar ===== */
+  .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .cal-head b{font-size:1rem;color:var(--text)}
+  .cal-head button{width:36px;height:36px;padding:0;border-radius:50%;font-size:1rem}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+  .cal-dow{font-size:.68rem;color:var(--muted);padding:2px 0}
+  .cal-day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:.82rem;color:var(--text);position:relative}
+  .cal-day.period{background:var(--accent);color:#fff;font-weight:700}
+  .cal-day.pred{border:2px dashed var(--accent)}
+  .cal-day.today{box-shadow:0 0 0 2px var(--text) inset}
+  .cal-legend{display:flex;gap:14px;justify-content:center;font-size:.72rem;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+  .cal-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+  /* ===== STAY Tree ===== */
+  .tree-stage{position:relative;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#2b1a12 center/cover no-repeat;touch-action:pan-y}
+  .tree-stage canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+  .tree-load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.9rem;text-shadow:0 1px 4px #000}
+  .tree-row{margin-top:14px}
+  .tree-row h4{font-size:.85rem;margin:0 0 8px;color:var(--text)}
+  .tree-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  #hueWheel{width:130px;height:130px;border-radius:50%;touch-action:none;cursor:crosshair;flex:none}
+  .tree-tools .side{flex:1;min-width:140px}
+  .tree-tools input[type=range]{width:100%}
+  .bg-pick,.orn-tray{display:flex;gap:8px;flex-wrap:wrap}
+  .bg-pick button{width:56px;height:56px;padding:0;border-radius:14px;border:3px solid transparent;background-size:cover;background-position:center}
+  .bg-pick button.on{border-color:var(--accent)}
+  .orn-tray button{width:48px;height:48px;padding:4px;border-radius:50%;background:var(--soft);border:2px solid var(--border)}
+  .orn-tray img{width:100%;height:100%;object-fit:contain;pointer-events:none}
 </style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 </head>
 <body data-theme="light">
 
@@ -610,65 +568,12 @@
     <button class="help-btn" id="connectBtn" type="button">🍓 Connect Corners</button>
   </div>
 
-  <nav class="app-nav" id="appNav" aria-label="Main navigation">
-    <button type="button" data-go="home" aria-current="page">🏠<br>Home</button>
-    <button type="button" data-go="log">➕<br>Log</button>
-    <button type="button" data-go="learn">📚<br>Learn</button>
-    <button type="button" data-go="garden">🌷<br>Garden</button>
-    <button type="button" data-go="more">⚙️<br>More</button>
-  </nav>
-
-  <section class="tab-screen" id="homeScreen" data-tab="home">
-  <!-- WELCOME CHECK-IN -->
+  <!-- CALENDAR -->
   <div class="card">
-    <div class="section-label">🩷 Welcome back, STAY!</div>
-    <p class="welcome-text">Binnie Clinic is your little space to check in, track your cycle, and take a moment for yourself.</p>
-    <div class="checkin-label">How are you feeling today?</div>
-    <div class="mood-grid" id="checkinMoodGrid">
-      <div class="mood-chip" data-mood="😊 Good">😊 Good</div>
-      <div class="mood-chip" data-mood="😐 Meh">😐 Meh</div>
-      <div class="mood-chip" data-mood="🥺 Low">🥺 Low</div>
-      <div class="mood-chip" data-mood="😤 Irritable">😤 Irritable</div>
-      <div class="mood-chip" data-mood="😴 Tired">😴 Tired</div>
-      <div class="mood-chip" data-mood="🥰 Soft">🥰 Soft</div>
-    </div>
-    <div class="checkin-response" id="checkinResponse" style="display:none;"></div>
-  </div>
-
-  <!-- STATS + PREDICTION -->
-  <div class="card">
-    <div class="section-label">📊 Your Stats</div>
-    <div class="stats-grid">
-      <div class="stat"><div class="num" id="statStreak">0</div><div class="lbl">entries logged</div></div>
-      <div class="stat"><div class="num" id="statAvgCycle">–</div><div class="lbl">avg cycle estimate</div></div>
-      <div class="stat"><div class="num" id="statTopMood">–</div><div class="lbl">top mood</div></div>
-    </div>
-
-    <div class="cycle-overview" id="cycleOverview"></div>
-
-    <div class="cycle-timeline" id="cycleTimeline">
-      <div class="stage" data-stage="period"><span>🩸</span><span class="lbl">Period</span></div>
-      <div class="connector"></div>
-      <div class="stage" data-stage="follicular"><span>🌱</span><span class="lbl">Follicular</span></div>
-      <div class="connector"></div>
-      <div class="stage" data-stage="fertile"><span>🌸</span><span class="lbl">Ovulation est.</span></div>
-      <div class="connector"></div>
-      <div class="stage" data-stage="luteal"><span>✨</span><span class="lbl">Luteal</span></div>
-    </div>
-    <div class="hint">Cycle phases and dates are rough estimates. They do not confirm ovulation and are not birth control.</div>
-
-    <div class="predict-banner" id="predictBanner">
-      Log a couple entries and I'll start predicting your next cycle 🔮
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="section-label">📅 Your Cycle Calendar</div>
-    <div class="calendar-head"><button type="button" class="secondary" id="calendarPrev" aria-label="Previous month">‹</button><b id="calendarTitle"></b><button type="button" class="secondary" id="calendarNext" aria-label="Next month">›</button></div>
-    <div class="calendar-grid" id="calendarGrid"></div>
-    <div class="calendar-legend">🩸 Logged period · ◌ Estimated window based on your history<br><span id="calendarPredictionText">Add period start dates to see a rough estimate.</span><br>Dates can vary. Tap a day to select it for logging.</div>
-    <div class="hint" id="calendarDayInfo" aria-live="polite">Select a date to see its saved entry.</div>
-    <button class="secondary" type="button" data-jump-log>＋ Log a date</button>
+    <div class="section-label">📅 My Calendar</div>
+    <div class="cal-head"><button type="button" class="secondary" id="calPrev" aria-label="Previous month">‹</button><b id="calTitle"></b><button type="button" class="secondary" id="calNext" aria-label="Next month">›</button></div>
+    <div class="cal-grid" id="calGrid"></div>
+    <div class="cal-legend"><span><i style="background:var(--accent)"></i>Period</span><span><i style="border:2px dashed var(--accent)"></i>Predicted</span><span><i style="box-shadow:0 0 0 2px var(--text) inset"></i>Today</span></div>
   </div>
 
   <!-- DR BINNIE -->
@@ -692,29 +597,86 @@
     </div>
   </div>
 
-  </section>
+  <!-- WELCOME CHECK-IN -->
+  <div class="card">
+    <div class="section-label">🩷 Welcome back, STAY!</div>
+    <p class="welcome-text">Binnie Clinic is your little space to check in, track your cycle, and take a moment for yourself.</p>
+    <div class="checkin-label">How are you feeling today?</div>
+    <div class="mood-grid" id="checkinMoodGrid">
+      <div class="mood-chip" data-mood="😊 Good">😊 Good</div>
+      <div class="mood-chip" data-mood="😐 Meh">😐 Meh</div>
+      <div class="mood-chip" data-mood="🥺 Low">🥺 Low</div>
+      <div class="mood-chip" data-mood="😤 Irritable">😤 Irritable</div>
+      <div class="mood-chip" data-mood="😴 Tired">😴 Tired</div>
+      <div class="mood-chip" data-mood="🥰 Soft">🥰 Soft</div>
+    </div>
+    <div class="checkin-response" id="checkinResponse" style="display:none;"></div>
+  </div>
 
-  <section class="tab-screen" id="logScreen" data-tab="log">
+  <!-- STATS + PREDICTION -->
+  <div class="card">
+    <div class="section-label">📊 Your Stats</div>
+    <div class="stats-grid">
+      <div class="stat"><div class="num" id="statStreak">0</div><div class="lbl">entries logged</div></div>
+      <div class="stat"><div class="num" id="statAvgCycle">–</div><div class="lbl">avg cycle (days)</div></div>
+      <div class="stat"><div class="num" id="statTopMood">–</div><div class="lbl">top mood</div></div>
+    </div>
+
+    <div class="cycle-overview" id="cycleOverview"></div>
+
+    <div class="cycle-timeline" id="cycleTimeline">
+      <div class="stage" data-stage="period"><span>🩸</span><span class="lbl">Period</span></div>
+      <div class="connector"></div>
+      <div class="stage" data-stage="follicular"><span>🌱</span><span class="lbl">Follicular</span></div>
+      <div class="connector"></div>
+      <div class="stage" data-stage="fertile"><span>🌸</span><span class="lbl">Fertile</span></div>
+      <div class="connector"></div>
+      <div class="stage" data-stage="luteal"><span>✨</span><span class="lbl">Luteal</span></div>
+    </div>
+
+    <div class="predict-banner" id="predictBanner">
+      Log a couple entries and I'll start predicting your next cycle 🔮
+    </div>
+  </div>
+
+  <!-- STAY TREE -->
+  <div class="card" id="treeCard">
+    <div class="section-label">🎄 My STAY Tree</div>
+    <div class="tree-stage" id="treeStage"><div class="tree-load" id="treeLoad">Scroll here to wake up your tree 🌲</div></div>
+    <div class="tree-row"><h4>🎨 Tree colour</h4>
+      <div class="tree-tools"><canvas id="hueWheel" width="260" height="260"></canvas>
+        <div class="side"><label class="hint" for="treeBright">Brightness</label><input type="range" id="treeBright" min="35" max="100" value="80">
+        <button type="button" class="ghost" id="treeClassic" style="margin-top:10px">🌲 Classic green</button></div></div></div>
+    <div class="tree-row"><h4>🖼️ Background</h4>
+      <div class="bg-pick" id="bgPick">
+        <button type="button" data-bg="/tree-bg-fireplace-room.jpg" style="background-image:url(/tree-bg-fireplace-room.jpg)" aria-label="Cozy room"></button>
+        <button type="button" data-bg="/tree-bg-townhouses.jpg" style="background-image:url(/tree-bg-townhouses.jpg)" aria-label="Night townhouses"></button>
+        <button type="button" data-bg="/tree-bg-snowstreet.jpg" style="background-image:url(/tree-bg-snowstreet.jpg)" aria-label="Snowy street"></button>
+        <button type="button" data-bg="/tree-bg-candyland.jpg" style="background-image:url(/tree-bg-candyland.jpg)" aria-label="Candy land"></button>
+        <button type="button" data-bg="/tree-bg-pixel-cozy-room.jpg" style="background-image:url(/tree-bg-pixel-cozy-room.jpg)" aria-label="Pixel cozy room"></button>
+        <button type="button" data-bg="/tree-bg-pixel-moon-town.jpg" style="background-image:url(/tree-bg-pixel-moon-town.jpg)" aria-label="Pixel moonlit town"></button>
+        <button type="button" data-bg="/tree-bg-pixel-red-street.jpg" style="background-image:url(/tree-bg-pixel-red-street.jpg)" aria-label="Pixel red street"></button>
+        <button type="button" data-bg="/tree-bg-pixel-candy-village.jpg" style="background-image:url(/tree-bg-pixel-candy-village.jpg)" aria-label="Pixel candy village"></button></div></div>
+    <div class="tree-row"><h4>🎀 Tap a SKZOO to hang it on your tree</h4>
+      <div class="orn-tray" id="ornTray"></div>
+      <button type="button" class="ghost" id="ornClear" style="margin-top:10px">Clear ornaments</button></div>
+    <p class="hint">Drag the tree sideways to spin it 💗</p>
+  </div>
+
   <!-- LOG ENTRY -->
   <div class="card">
     <div class="section-label">📅 Log Today</div>
 
-    <label class="field">🗓️ Log date</label>
-    <input type="date" id="logDate">
-
-    <label class="field">📅 Period began (only if today is day one)</label>
+    <label class="field">📅 Period Start Date</label>
     <input type="date" id="startDate">
 
     <label class="field">🩲 Period Length (days)</label>
-    <input type="number" id="periodLength" min="1" max="31" placeholder="Often around 2–7 days; varies">
-    <div class="hint">Many periods last up to 7 days; your pattern can differ.</div>
+    <input type="number" id="periodLength" min="1" max="10" placeholder="Usually 4–7 days">
+    <div class="hint">Usually 4–7 days</div>
 
-    <label class="field">🩸 Flow today</label>
-    <select id="flowLevel"><option value="">Not logging flow</option><option>Spotting</option><option>Light</option><option>Medium</option><option>Heavy</option></select>
-
-    <label class="field">🔁 Usual cycle length (optional)</label>
-    <input type="number" id="cycleLength" min="15" max="90" placeholder="Leave blank if unsure" value="">
-    <div class="hint">Cycle length is counted from the first day of one period to the first day of the next. Estimates use your history when available; cycles can vary, especially in the first few years.</div>
+    <label class="field">🔁 Cycle Length (days)</label>
+    <input type="number" id="cycleLength" min="15" max="45" placeholder="28" value="28">
+    <div class="hint">Default is 28 if unsure</div>
 
     <label class="field">🎭 Mood Today</label>
     <div class="mood-grid" id="moodGrid">
@@ -737,7 +699,6 @@
       <div class="symptom-chip" data-symptom="Nausea">Nausea</div>
       <div class="symptom-chip" data-symptom="Acne">Acne</div>
     </div>
-    <label class="field">Add a symptom to your list</label><div class="flow-row"><input id="customSymptomInput" maxlength="32" placeholder="Your symptom"><button type="button" id="addSymptomBtn">Add</button></div>
 
     <label class="field">📝 Notes</label>
     <textarea id="notes" placeholder="Light cramps, watched SKZ VLive, wanted chocolate..."></textarea>
@@ -753,124 +714,8 @@
   <div class="card" id="entriesCard" style="display:none;">
     <div class="section-label">📋 My Clinic Diary</div>
     <div class="diary-lock-note">🔒 Stored on this device only — never uploaded anywhere</div>
-    <input type="search" id="diarySearch" placeholder="Search notes or symptoms…" aria-label="Search diary entries">
     <div id="entriesList"></div>
   </div>
-
-  </section>
-
-  <section class="card tab-screen" id="learnScreen" data-tab="learn">
-    <div class="section-label">📚 Binnie's Health Library</div>
-    <p class="muted-copy">Friendly answers to common period questions. These are education, not diagnoses. Search the questions people actually ask.</p>
-    <input class="library-search" id="librarySearch" type="search" placeholder="Search symptoms or questions…" aria-label="Search health articles">
-    <div class="library-cats" id="libraryCats"></div>
-    <div class="library-list" id="libraryList"></div>
-    <article id="libraryArticle" class="article-card" hidden></article>
-    <div class="card article-card"><h3>🚩 When should I talk to someone?</h3><ul><li>Bleeding lasts longer than 7 days, or you often need to change a pad or tampon every 1–2 hours.</li><li>You go 3 months without a period, or periods repeatedly come very frequently or far apart.</li><li>Pain is severe, getting worse, or keeps you from school or everyday activities.</li><li>You feel faint, dizzy, unusually breathless, or very weak, especially with heavy bleeding.</li><li>You have fever or unusual discharge with pelvic pain.</li></ul><p>If bleeding is very heavy and you feel faint or seriously unwell, tell a trusted adult and seek urgent local medical help. You deserve care without needing to prove that it is “bad enough.”</p><p class="article-meta">Thresholds vary by age and situation. A clinician can assess your own pattern; this list cannot diagnose you.</p></div>
-    <div class="card article-card"><h3>🌱 The cycle, simply</h3><p><b>Period:</b> the uterine lining sheds. <b>Follicular phase:</b> the body prepares an egg and the lining starts to build again. <b>Ovulation:</b> an ovary may release an egg; its timing can vary. <b>Luteal phase:</b> hormones change as the body prepares for the next period. Calendar apps can only estimate phases; they cannot confirm ovulation or prevent pregnancy.</p><p>Cycles are counted from the first day of one period to the first day of the next. Teen cycles often vary, especially in the first few years after periods begin.</p></div>
-    <p class="article-meta">Source links checked 13 Dec 2026 · These articles have not been individually reviewed by a clinician. Sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11792152/" target="_blank" rel="noopener">adolescent online-information study</a>, <a href="https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/Pages/Menstrual-Disorders.aspx" target="_blank" rel="noopener">AAP / HealthyChildren</a>, <a href="https://www.nhs.uk/symptoms/period-pain/" target="_blank" rel="noopener">NHS period pain</a>, <a href="https://www.who.int/news-room/fact-sheets/detail/menstrual-health" target="_blank" rel="noopener">WHO menstrual health</a>. See each article for topic sources.</p>
-  </section>
-
-  <section class="card tab-screen" id="gardenScreen" data-tab="garden">
-    <div class="section-label">🌷 STAY Garden</div>
-    <p class="muted-copy">A little shared corner to leave kindness. The Garden is separate from your cycle diary.</p>
-    <div class="garden-status" id="gardenStatus" aria-live="polite">Preview mode — connect a Garden backend to see shared ornaments and send gifts.</div>
-    <div class="garden-warning"><b>Private note safety:</b> Notes stay hidden from other STAYs. Garden moderators review every gift before delivery and can review reports. Never include your real name, school, location, phone, email, or social handle. Anonymous Garden profiles can be lost if browser data is cleared.</div>
-    <div class="garden-card">
-      <div class="section-label">🎄 My fluffy tree</div>
-      <p class="garden-note">Choose your tree color and a cozy winter room. Approved gifts from other STAYs will hang here as SKZOO ornaments.</p>
-      <div class="personal-tree-scene" id="gardenPersonalTree" style="background-image:url('garden-assets/cozy-fireplace.png')" aria-label="Your personal fluffy Christmas tree">
-        <div class="personal-tree-title">My STAY Tree ✨</div>
-        <div class="tree-ground"></div>
-        <div class="fluffy-tree" id="gardenFluffyTree">
-          <span class="tree-topper" aria-hidden="true">⭐</span><div class="tree-garland"></div>
-          <div class="tree-tier t1"></div><div class="tree-tier t2"></div><div class="tree-tier t3"></div><div class="tree-tier t4"></div><div class="tree-trunk"></div>
-        </div>
-        <div class="tree-ornaments" id="gardenTreeOrnaments" aria-label="SKZOO gifts on your tree"></div>
-        <div class="tree-empty-note" id="gardenTreeGiftStatus">Sample ornaments · approved gifts will appear here</div>
-      </div>
-      <div class="tree-personalizer">
-        <label class="tree-color-row" for="gardenTreeColor"><input type="color" id="gardenTreeColor" value="#168950"><span><b>Tree color</b><br><small>Use the color wheel to make it yours</small></span></label>
-        <div><b class="field">Pick a winter backdrop</b><div class="tree-backdrop-picker" aria-label="Choose a Christmas tree background">
-          <button type="button" class="tree-backdrop-choice" data-tree-backdrop="winter-village" aria-label="Snowy village" style="background-image:url('garden-assets/winter-village.png')"><span>Snowy village</span></button>
-          <button type="button" class="tree-backdrop-choice" data-tree-backdrop="winter-street" aria-label="Christmas street" style="background-image:url('garden-assets/winter-street.png')"><span>Christmas street</span></button>
-          <button type="button" class="tree-backdrop-choice" data-tree-backdrop="pink-snow-village" aria-label="Pink snow village" style="background-image:url('garden-assets/pink-snow-village.png')"><span>Pink snow</span></button>
-          <button type="button" class="tree-backdrop-choice" data-tree-backdrop="cozy-fireplace" aria-label="Cozy fireplace" style="background-image:url('garden-assets/cozy-fireplace.png')"><span>Cozy room</span></button>
-        </div></div>
-      </div>
-      <p class="garden-note">Your tree style saves on this device. Join the Garden and save your profile to sync it with your account.</p>
-      <div class="section-label" style="margin-top:20px">🌐 Global Tree</div>
-      <label class="field" for="gardenSeason">Seasonal Garden</label>
-      <select id="gardenSeason"><option value="auto">✨ Use this season</option><option value="stymas">❄️ STAYmas</option><option value="love">💗 Love Garden</option><option value="spring">🌸 Bloom With STAY</option><option value="birthday">🎂 Member Birthdays</option></select>
-      <div class="garden-scene" id="gardenScene" data-season="spring" role="img" aria-label="A colorful 3D-style community garden with a tree">
-        <div class="garden-sun"></div><div class="garden-tree"><div class="garden-crown"></div></div>
-        <div class="garden-orbit" id="gardenOrbit" aria-label="Public ornaments on the tree"></div>
-        <div class="garden-world-status" id="gardenWorldStatus">The shared tree will bloom here when the community backend is connected.</div>
-      </div>
-      <div class="garden-collections" id="gardenCollections" aria-label="SKZOO ornament collections"></div>
-      <div class="garden-public-list" id="gardenPublicList"></div>
-    </div>
-
-    <div class="garden-card">
-      <div class="section-label">🔐 Join the Garden</div>
-      <p class="garden-note">Joining creates an anonymous account; no email or phone number is requested. Your nickname is a random STAY code. A CAPTCHA helps protect the community from spam.</p>
-      <label class="garden-note"><input type="checkbox" id="gardenOptIn" style="width:auto"> I understand my Garden gift note is reviewed by moderators before delivery, and I agree not to share personal contact details.</label>
-      <div id="gardenTurnstile"></div>
-      <button type="button" id="gardenJoinBtn">Enable my private Garden profile</button>
-      <div class="garden-profile-settings" id="gardenProfileSettings" hidden>
-        <div class="garden-status" id="gardenHandle"></div>
-        <label><input type="checkbox" id="gardenShowHandle"> Show my random STAY code beside ornaments I gift</label>
-        <label><input type="checkbox" id="gardenAcceptMessages" checked> Let visitors send a private note to my tree</label>
-        <button type="button" class="secondary" id="gardenSaveProfile">Save Garden privacy and tree</button>
-      </div>
-    </div>
-
-    <div class="garden-card">
-      <div class="section-label">🌳 My Tree</div>
-      <p class="garden-note">Private gifts delivered to you appear here. Only you and the sender can open an approved note; moderators can review it for safety.</p>
-      <div class="garden-private-list" id="gardenMyTree"><div class="empty">Join the Garden to check your tree.</div></div>
-    </div>
-
-    <div class="garden-card">
-      <div class="section-label">🎀 My Gifts</div>
-      <p class="garden-note">Your pending gifts stay here while they wait for review.</p>
-      <div class="garden-private-list" id="gardenMyGifts"><div class="empty">Your sent gifts will appear here after you join.</div></div>
-    </div>
-
-    <div class="garden-card">
-      <div class="section-label">🎁 Leave a little happiness</div>
-      <p class="garden-note" id="gardenRecipientLabel">Choose a public tree ornament to gift a new decoration to that member.</p>
-      <div class="garden-compose" id="gardenComposer" hidden>
-        <label class="field">Choose your SKZOO ornament</label>
-        <div class="garden-choice-row" id="gardenChoices"></div>
-        <label class="field" for="gardenMessage">Private note (up to 280 characters)</label>
-        <textarea id="gardenMessage" maxlength="280" placeholder="Write something kind. Keep contact details and social handles out of your note." autocomplete="off"></textarea>
-        <div class="garden-note" id="gardenMessageCount">0 / 280</div>
-        <div class="garden-item-actions"><button type="button" id="gardenSendBtn">Send for safety review 💌</button><button type="button" class="secondary" id="gardenCancelCompose">Cancel</button></div>
-      </div>
-    </div>
-
-    <div class="garden-card garden-mod-panel" id="gardenModPanel" hidden>
-      <div class="section-label">🛡️ Garden moderation</div>
-      <p class="garden-note">Pending gifts are private while they wait for a moderator. Approve or reject them here.</p>
-      <div id="gardenModQueue" class="garden-mod-list"></div>
-    </div>
-  </section>
-
-  <section class="tab-screen" id="moreScreen" data-tab="more">
-    <div class="card">
-    <div class="section-label">⚙️ More from Binnie Clinic</div>
-    <h3>🧺 Period prep checklist</h3><p class="muted-copy">A little kit for school, travel, or wherever your day takes you.</p>
-    <div class="checklist" id="prepChecklist"></div>
-    <label class="field">Add your own item</label><div class="flow-row"><input id="customPrepInput" maxlength="48" placeholder="Your checklist item"><button type="button" id="addPrepBtn">Add</button></div>
-    <hr style="border:0;border-top:1px solid var(--border);margin:18px 0">
-    <h3>📊 Cycle insights</h3><p class="muted-copy" id="insightsNote">Log a few dates to see personal patterns. Small samples can be misleading.</p><div class="insight-bars" id="insightBars"></div>
-    <div class="btn-row"><button type="button" class="secondary" id="exportDataBtn">📤 Export my data</button><button type="button" class="secondary" id="printSummaryBtn">🧾 Print visit summary</button></div>
-    <div class="btn-row"><button type="button" class="secondary" id="importDataBtn">📥 Import backup</button><input id="importDataFile" type="file" accept="application/json,.json" hidden></div>
-    <h3>♿ Reading & motion</h3><div class="btn-row"><button type="button" class="secondary" id="textSizeBtn">Aa Larger text</button><button type="button" class="secondary" id="contrastBtn">◐ Higher contrast</button><button type="button" class="secondary" id="motionBtn">⏸ Reduce motion</button></div>
-    <div class="btn-row"><button type="button" class="secondary" id="openSettingsMore">⚙️ Settings & reminders</button><button type="button" class="secondary" id="openStayIdMore">🪪 STAY ID</button></div>
-    <div class="muted-copy" id="offlineStatus" aria-live="polite">Offline status: checking…</div>
-    </div>
 
   <!-- STAY ID CARD -->
   <div class="card" id="stayIdSection">
@@ -925,8 +770,6 @@
     <div class="ship-reset"><button class="secondary" id="shipReset" type="button">Reset bubbles 🔄</button></div>
   </div>
 
-  </section>
-
   <div class="footer">
     Created by Tulika Soni 🌷 x STAY project 💗<br>
     © 2026 "Binnie Clinic." Original fan-made project — not affiliated with JYP Entertainment.
@@ -947,9 +790,9 @@
     <h3>The general numbers</h3>
     <ul>
       <li>First periods usually show up somewhere between ages 10–15, but everybody's timeline is different.</li>
-      <li>A cycle is counted from the first day of one period to the first day of the next. Cycle timing varies, and teen cycles are often irregular during the first few years.</li>
-      <li>Bleeding often lasts up to 7 days, but each person's pattern can differ.</li>
-      <li>Cycles can be irregular in the first few years after periods begin. More than 3 months between periods is a reason for a teen to check with a healthcare professional.</li>
+      <li>A "cycle" is counted from the first day of one period to the first day of the next — commonly around 21–35 days, with 28 being the textbook average.</li>
+      <li>The bleeding itself usually lasts about 3–7 days.</li>
+      <li>Irregular cycles are very common in the first couple years — it usually settles down over time.</li>
     </ul>
 
     <h3>What can help day-to-day</h3>
@@ -962,8 +805,8 @@
 
     <h3>When to actually check in with a doctor</h3>
     <ul>
-      <li>No first period by age 15, or more than 3 months between periods as a teen.</li>
-      <li>Bleeding that soaks a pad or tampon every 1–2 hours for several hours, or lasts longer than 7 days.</li>
+      <li>No period at all by around age 15–16.</li>
+      <li>Bleeding so heavy you're soaking through a pad/tampon every hour.</li>
       <li>Pain that stops you from going about your day, even with rest or a heating pad.</li>
       <li>Periods that suddenly become very irregular after being regular.</li>
     </ul>
@@ -1069,15 +912,7 @@
       <div class="connect-card-title">🐰 Binnie Corner</div>
       <p class="connect-text"><b>Binnie Clinic <span id="connectVersionTag"></span></b></p>
       <div class="connect-changelog">
-        <b>✨ What's new — v2.0.0</b>
-        <ul>
-          <li>🧭 Five tabs: Home, Log, Learn, Garden, and More; your cycle calendar lives on Home</li>
-          <li>📅 Calendar, period-flow logging, and history-based rough date ranges</li>
-          <li>📚 Searchable Health Library with 31 teen-friendly answers, sources, and when-to-get-help guidance</li>
-          <li>📊 On-device insights, a prep checklist, diary search, private backup, and print summary</li>
-          <li>♿ Larger text, higher contrast, reduced motion, and custom symptoms</li>
-        </ul>
-        <b>✨ v1.9.8</b>
+        <b>✨ What's new — v1.9.8</b>
         <ul>
           <li>💗 STAY ID card redesigned again — baby pink heart-scallop border, bow &amp; star details, now uses a real designed graphic as the card face for a truer look</li>
         </ul>
@@ -1159,7 +994,7 @@
     <div class="modal-sub">This will remove everything stored locally in this browser:</div>
     <ul class="privacy-list">
       <li>Your name</li>
-      <li>All logged cycle entries, flow, and diary notes</li>
+      <li>All logged cycle entries &amp; diary notes</li>
       <li>Mood check-ins</li>
       <li>Theme &amp; background preferences</li>
     </ul>
@@ -1188,7 +1023,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/cropperjs@1.6.2/dist/cropper.min.js" defer></script>
-<script src="/garden-config.js"></script>
 <script>
   // ---------------- background emoji pattern (chick / strawberry / cheese) ----------------
   const emojiSet = ['🐤','🐥','🍓','🧀','🍡'];
@@ -1216,6 +1050,7 @@
   }
   function saveEntries(){
     try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(entries)); }catch(e){}
+    if(window.renderCalendar) renderCalendar();
   }
   let entries = loadEntries();
   let selectedMood = null;
@@ -1237,13 +1072,13 @@
 
   const binnieTips = [
     "Heating pad on low + oversized hoodie = instant STAY-approved comfort. No notes.",
-    "Cravings hitting? If chocolate sounds good, it can be a comforting snack — no food has to be earned.",
+    "Cravings hitting? Chocolate is basically a certified mood stabilizer today, go for it.",
     "Cramps bad? Gentle stretching or just lying flat and watching a Stray Kids vlive both count as self-care.",
     "Hydrate, {name}! Water bottle nearby, sip through the day like it's your job.",
     "Low energy days are valid days, {name}. Rest isn't lazy, it's recovery — protect your nap time.",
     "If you're irritable, that's okay too. Tell the people around you it's just today, not you.",
     "A warm bath + a slow playlist can do more for cramps than you'd expect.",
-    "Feeling extra drained? Rest if you can, and track it. Ongoing tiredness with heavy bleeding is worth mentioning to a clinician.",
+    "Iron-rich snacks (nuts, dried fruit) can help if you're feeling extra drained this week.",
     "You don't owe anyone full energy today, {name}. Bare minimum is a completely acceptable goal.",
     "Track your patterns — knowing your own rhythm is the real power move here."
   ];
@@ -1252,7 +1087,7 @@
     cramps: "A heating pad or hot water bottle on your lower belly, plus some gentle stretching, can take the edge off cramps. Rest is genuinely part of the treatment.",
     fatigue: "Feeling tired today? A little rest, hydration, and something nourishing might help more than pushing through. Nap time is productive time.",
     headache: "Headaches during your cycle are common — water, a dim quiet room, and a short lie-down can help. If it's severe or won't let up, that's worth mentioning to a doctor.",
-    cravings: "Cravings are okay. Choose a snack that sounds good and feels comfortable for you.",
+    cravings: "Cravings hitting? Chocolate is basically a certified mood stabilizer today, go for it — your body's just asking for a little extra energy right now.",
     nausea: "Nausea can happen around your cycle too. Small, bland snacks (crackers, toast) and sipping water slowly usually help more than a big meal.",
     mood: "Mood swings are so normal here, {name}. Be gentle with yourself — you're not 'too much,' your hormones are just doing a lot of work this week."
   };
@@ -1340,7 +1175,7 @@
 
   // ---------------- welcome check-in ----------------
   const CHECKIN_KEY = 'binnieClinicCheckin';
-  function todayStr(){ const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
+  function todayStr(){ return new Date().toISOString().slice(0,10); }
   function showCheckinResponse(){
     const resp = document.getElementById('checkinResponse');
     resp.style.display = 'block';
@@ -1401,11 +1236,13 @@
 
   // recalculates from live entries every time — never trusts a stale stored date
   function estimatedNextPeriodDate(){
-    const starts=[...new Set(entries.map(e=>e.startDate).filter(Boolean))].sort();
-    if(starts.length<2) return null;
-    const gaps=[];for(let i=1;i<starts.length;i++){const n=Math.round((new Date(starts[i]+'T00:00:00')-new Date(starts[i-1]+'T00:00:00'))/86400000);if(n>=15&&n<=90)gaps.push(n)}
-    if(!gaps.length)return null;
-    const avg=Math.round(gaps.reduce((a,b)=>a+b,0)/gaps.length),nextDate=new Date(starts[starts.length-1]+'T00:00:00');nextDate.setDate(nextDate.getDate()+avg);return nextDate;
+    const dated = entries.filter(e=>e.startDate).sort((a,b)=> new Date(b.startDate) - new Date(a.startDate));
+    if(!dated.length) return null;
+    const latest = dated[0];
+    const cLen = parseInt(latest.cycleLength) || 28;
+    const nextDate = new Date(latest.startDate + 'T00:00:00');
+    nextDate.setDate(nextDate.getDate() + cLen);
+    return nextDate;
   }
 
   function loadLastFired(){
@@ -1507,7 +1344,7 @@
   helpOverlay.addEventListener('click', (e)=>{ if(e.target === helpOverlay) helpOverlay.classList.remove('show'); });
 
   // ---------------- app version ----------------
-  const APP_VERSION = 'v2.2.0';
+  const APP_VERSION = 'v1.9.8';
   document.getElementById('versionTag').textContent = APP_VERSION;
   document.getElementById('connectVersionTag').textContent = APP_VERSION;
 
@@ -1559,7 +1396,7 @@
     }
   });
   document.getElementById('confirmClearData').addEventListener('click', ()=>{
-    const keysToClear = [STORAGE_KEY, NAME_KEY, NAME_KEY + 'Seen', THEME_KEY, CHECKIN_KEY, BG_KEY, REMINDER_KEY, LAST_FIRED_KEY, LAST_VISIT_KEY, 'binnieClinicPrepV2','binnieClinicCustomSymptoms','binnieClinicTextScale','binnieClinicContrast','binnieClinicReduceMotion'];
+    const keysToClear = [STORAGE_KEY, NAME_KEY, NAME_KEY + 'Seen', THEME_KEY, CHECKIN_KEY, BG_KEY, REMINDER_KEY, LAST_FIRED_KEY, LAST_VISIT_KEY];
     keysToClear.forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} });
     showToast('Data cleared 🧹');
     setTimeout(()=> window.location.reload(), 700);
@@ -1647,8 +1484,7 @@
   function updateStats(){
     document.getElementById('statStreak').textContent = entries.length;
 
-    const startDates=[...new Set(entries.map(e=>e.startDate).filter(Boolean))].sort();
-    const cycleLens=[];for(let i=1;i<startDates.length;i++){const n=Math.round((new Date(startDates[i]+'T00:00:00')-new Date(startDates[i-1]+'T00:00:00'))/86400000);if(n>=15&&n<=90)cycleLens.push(n)}
+    const cycleLens = entries.map(e=>parseInt(e.cycleLength)).filter(n=>!isNaN(n));
     const avg = cycleLens.length ? Math.round(cycleLens.reduce((a,b)=>a+b,0)/cycleLens.length) : null;
     document.getElementById('statAvgCycle').textContent = avg ?? '–';
 
@@ -1679,31 +1515,28 @@
 
     // ---- visual timeline ----
     document.querySelectorAll('.cycle-timeline .stage').forEach(s=>s.classList.remove('active'));
-    if(currentDay && dated.length && avg){
+    if(currentDay && dated.length){
       const pLen = parseInt(dated[0].periodLength) || 5;
-      const cLen = avg || 0;
+      const cLen = parseInt(dated[0].cycleLength) || 28;
       let stage = 'luteal';
       if(currentDay <= pLen) stage = 'period';
-      else if(cLen && currentDay <= Math.round(cLen*0.45)) stage = 'follicular';
-      else if(cLen && currentDay <= Math.round(cLen*0.6)) stage = 'fertile';
+      else if(currentDay <= Math.round(cLen*0.45)) stage = 'follicular';
+      else if(currentDay <= Math.round(cLen*0.6)) stage = 'fertile';
       const activeEl = document.querySelector(`.cycle-timeline .stage[data-stage="${stage}"]`);
       if(activeEl) activeEl.classList.add('active');
     }
 
     // ---- prediction banner ----
     const banner = document.getElementById('predictBanner');
-    if(dated.length && avg){
+    if(dated.length){
       const latest = dated[0];
+      const cLen = parseInt(latest.cycleLength) || 28;
       const nextDate = new Date(latest.startDate + 'T00:00:00');
-      const earliest = new Date(latest.startDate + 'T00:00:00');
-      const latestEstimate = new Date(latest.startDate + 'T00:00:00');
-      earliest.setDate(earliest.getDate() + Math.min(...cycleLens));
-      latestEstimate.setDate(latestEstimate.getDate() + Math.max(...cycleLens));
+      nextDate.setDate(nextDate.getDate() + cLen);
       const opts = { month:'short', day:'numeric' };
-      const range=earliest.toLocaleDateString(undefined,opts)+(dayKey(earliest)===dayKey(latestEstimate)?'':' – '+latestEstimate.toLocaleDateString(undefined,opts));
-      banner.innerHTML = `<b>🔮 Rough next-period estimate:</b> ${range}<span class="predict-disclaimer">Range based on your logged starts. Cycles vary; this is not a guarantee or ovulation confirmation.</span>`;
+      banner.innerHTML = `<b>🔮 Estimated next period:</b> ${nextDate.toLocaleDateString('en-US', opts)}<span class="predict-disclaimer">Predictions are estimates and may not always be accurate.</span>`;
     } else {
-      banner.textContent = 'Log at least two period start dates to see a personal estimate. Dates can vary.';
+      banner.textContent = "Log a couple entries and I'll start predicting your next cycle 🔮";
     }
 
     updateDwaekki();
@@ -1724,13 +1557,12 @@
       return;
     }
     list.innerHTML = entries.slice().reverse().map(e=>{
-      const tags = (e.symptoms||[]).length ? e.symptoms.map(s=>`<span class="tag">${escapeText(s)}</span>`).join('') : '';
-      return `<div class="diary-date">${formatDateLong(e.logDate || e.startDate)}</div>
+      const tags = e.symptoms.length ? e.symptoms.map(s=>`<span class="tag">${s}</span>`).join('') : '';
+      return `<div class="diary-date">${formatDateLong(e.startDate)}</div>
         <div class="diary-entry">
-          🩸 Flow: ${escapeText(e.flow || 'Not logged')}<br>
-          🌸 Mood: ${escapeText(e.mood || 'Not set')}<br>
-          🩷 Symptoms: ${(e.symptoms||[]).length ? e.symptoms.map(escapeText).join(' · ') : 'None logged'}<br>
-          📝 Notes: ${escapeText(e.notes || 'No notes')}
+          🌸 Mood: ${e.mood || 'Not set'}<br>
+          🩷 Symptoms: ${e.symptoms.length ? e.symptoms.join(' · ') : 'None logged'}<br>
+          📝 Notes: ${e.notes || 'No notes'}
           ${tags ? `<div class="tags">${tags}</div>` : ''}
           <div class="diary-actions">
             <button class="edit-entry" data-id="${e.id}" type="button">Edit ✏️</button>
@@ -1758,10 +1590,8 @@
         if(!entry) return;
         editingId = id;
         document.getElementById('startDate').value = entry.startDate || '';
-        document.getElementById('logDate').value = entry.logDate || entry.startDate || '';
-        document.getElementById('flowLevel').value = entry.flow || '';
         document.getElementById('periodLength').value = entry.periodLength || '';
-        document.getElementById('cycleLength').value = entry.cycleLength || '';
+        document.getElementById('cycleLength').value = entry.cycleLength || '28';
         document.getElementById('notes').value = entry.notes || '';
         document.querySelectorAll('#moodGrid .mood-chip').forEach(c=>{
           c.classList.toggle('active', c.dataset.mood === entry.mood);
@@ -1781,10 +1611,8 @@
   document.getElementById('saveBtn').addEventListener('click', ()=>{
     const entryData = {
       startDate: document.getElementById('startDate').value,
-      logDate: document.getElementById('logDate').value || todayStr(),
-      flow: document.getElementById('flowLevel').value,
       periodLength: document.getElementById('periodLength').value,
-      cycleLength: document.getElementById('cycleLength').value,
+      cycleLength: document.getElementById('cycleLength').value || '28',
       mood: selectedMood,
       symptoms: Array.from(selectedSymptoms),
       notes: document.getElementById('notes').value
@@ -1806,8 +1634,6 @@
     dwaekkiSay('Entry saved! Good job taking a moment for yourself. 💗', 4000);
 
     document.getElementById('startDate').value='';
-    document.getElementById('logDate').value=todayStr();
-    document.getElementById('flowLevel').value='';
     document.getElementById('periodLength').value='';
     document.getElementById('notes').value='';
     document.querySelectorAll('#moodGrid .mood-chip').forEach(c=>c.classList.remove('active'));
@@ -2033,248 +1859,6 @@
       }).catch(()=>{});
     });
   }
-
-  // ---------------- Binnie Clinic 2.0: navigation, calendar, library, insights ----------------
-  const navButtons = [...document.querySelectorAll('#appNav [data-go]')];
-  const tabScreens = [...document.querySelectorAll('.tab-screen[data-tab]')];
-  const moreScreen = document.getElementById('moreScreen');
-  moreScreen.prepend(document.getElementById('installCard'),document.querySelector('.stayid-teaser'));
-  function showTab(tab){
-    tabScreens.forEach(el=>el.classList.toggle('tab-visible',el.dataset.tab===tab));
-    navButtons.forEach(b=>{if(b.dataset.go===tab)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-    window.scrollTo({top:0,behavior:'smooth'});
-    if(tab==='home') renderCalendar();
-    if(tab==='more') renderInsights();
-  }
-  navButtons.forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
-  document.querySelectorAll('[data-jump-log]').forEach(b=>b.addEventListener('click',()=>showTab('log')));
-  document.getElementById('openSettingsMore').addEventListener('click',()=>document.getElementById('settingsBtn').click());
-  document.getElementById('openStayIdMore').addEventListener('click',()=>{showTab('more');document.getElementById('stayIdSection').scrollIntoView({behavior:'smooth'})});
-  document.getElementById('logDate').value=todayStr();
-
-  const libCats=['All','Pain & discomfort','Blood & discharge','Cycle changes','Mood & PMS','Period care'];
-  const sourceNHS='<a href="https://www.nhs.uk/symptoms/period-pain/" target="_blank" rel="noopener">NHS period pain</a>';
-  const sourceKids='<a href="https://kidshealth.org/en/teens/irregular-periods.html" target="_blank" rel="noopener">Nemours KidsHealth</a>';
-  const sourceBlood='<a href="https://kidshealth.org/en/teens/menstruation.html" target="_blank" rel="noopener">Nemours KidsHealth: periods</a>';
-  const sourceClots='<a href="https://kidshealth.org/en/teens/clumps.html" target="_blank" rel="noopener">Nemours KidsHealth: clots</a>';
-  const sourceAAP='<a href="https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/Pages/Menstrual-Disorders.aspx" target="_blank" rel="noopener">AAP / HealthyChildren</a>';
-  const sourceWHO='<a href="https://www.who.int/news-room/fact-sheets/detail/menstrual-health" target="_blank" rel="noopener">WHO menstrual health</a>';
-  const sourceUNICEF='<a href="https://www.unicef.org/timorleste/media/2376/file/Menstrual-Hygiene-Management-English.pdf" target="_blank" rel="noopener">UNICEF menstrual-health myth guide</a>';
-  const articles=[
-    {c:'Pain & discomfort',t:'Why do my period cramps hurt?',q:'cramps pain stomach ache',w:'Cramps are tightening or pain low in the belly before or during a period.',y:'The uterus contracts to shed its lining. Cramp chemicals called prostaglandins help trigger those contractions.',h:'Try a warm pack wrapped in cloth, a warm bath, gentle movement if comfortable, and rest. Track when pain starts and how it affects your day.',s:'Talk with a trusted adult or clinician if pain is severe, worsening, happens outside your period, or stops you from school or daily activities.',src:sourceNHS},
-    {c:'Pain & discomfort',t:'Why do I get cramps before my period?',q:'premenstrual cramps early',w:'Some people notice cramps shortly before bleeding begins.',y:'Cycle hormones and uterine activity change across the cycle; timing differs from person to person.',h:'Note the days pain happens and what eases it. Warmth and gentle movement may help.',s:'Get advice if pain is new, severe, keeps worsening, or disrupts usual activities.',src:sourceNHS},
-    {c:'Pain & discomfort',t:'Can period pain spread to my back or thighs?',q:'backache leg pain',w:'Period pain may be felt in the lower back or thighs as well as the lower belly.',y:'Pain signals from the pelvis can be felt in nearby areas.',h:'Try gentle stretching, warmth, and a comfortable position; pause if movement makes pain worse.',s:'Talk with a clinician if pain is severe, persistent, or interferes with daily life.',src:sourceNHS},
-    {c:'Pain & discomfort',t:'Why do I get a headache around my period?',q:'headache migraine',w:'Headaches can happen around a period, but not every headache is caused by the cycle.',y:'Hormone changes may be one factor; sleep, stress, hydration, and other causes can matter too.',h:'Rest somewhere quiet, drink to thirst, and record timing and severity. Ask a trusted adult before taking medicine.',s:'Seek medical advice for repeated disabling headaches, new severe headache, vision or weakness symptoms, or headaches that worry you.',src:sourceWHO},
-    {c:'Pain & discomfort',t:'Why are my breasts sore before my period?',q:'breast tenderness swollen',w:'Breasts can feel tender or fuller at different points in the cycle.',y:'Hormone changes can affect breast tissue; soreness can also have other causes.',h:'A comfortable supportive bra and warm or cool compress may feel soothing. Track whether it follows a pattern.',s:'Ask a clinician about a new lump, redness, discharge, one-sided persistent pain, or symptoms that concern you.',src:sourceWHO},
-    {c:'Pain & discomfort',t:'Why am I so tired during my period?',q:'fatigue weak sleepy',w:'Energy can dip around a period, and tiredness has many possible causes.',y:'Pain, sleep changes, mood, illness, and heavy bleeding can all affect energy. Heavy bleeding can contribute to iron deficiency.',h:'Rest, eat regular meals if you can, and track tiredness with flow and sleep.',s:'Talk to a clinician if tiredness persists or comes with heavy bleeding, dizziness, faintness, or unusual breathlessness.',src:sourceAAP},
-    {c:'Pain & discomfort',t:'Why do I feel nauseous during my period?',q:'sick stomach vomiting',w:'Some people feel queasy with menstrual cramps.',y:'The body’s cramp-related chemicals can also affect the digestive system; nausea may have unrelated causes.',h:'Sip fluids and try small gentle meals if tolerated. Rest and note when it happens.',s:'Get medical help for repeated vomiting, dehydration, severe pain, fever, or symptoms that are getting worse.',src:sourceWHO},
-    {c:'Pain & discomfort',t:'Why do I feel bloated before my period?',q:'puffy swollen stomach',w:'A bloated or full feeling can happen before or during a period.',y:'Hormone shifts may influence fluid balance and digestion; patterns vary.',h:'Comfortable movement, regular fluids, and noting the timing may help you learn your own pattern.',s:'Talk with a clinician if swelling is persistent, severe, painful, or not following your usual pattern.',src:sourceWHO},
-    {c:'Pain & discomfort',t:'Why do I poop more or get constipated on my period?',q:'diarrhea bowel digestion',w:'Bowel habits can change around a period for some people.',y:'Cycle-related body changes can affect the gut, though food, stress, and illness can also be involved.',h:'Drink regularly, eat what feels comfortable, and track the pattern.',s:'Seek advice for severe or lasting diarrhea, blood in stool, dehydration, or pain that disrupts daily life.',src:sourceWHO},
-    {c:'Mood & PMS',t:'Why do I feel emotional or irritable before my period?',q:'mood swings crying anxious sad',w:'Some people notice mood changes before or during bleeding; others do not.',y:'Cycle changes may relate to mood, but stress, sleep, relationships, and health also matter.',h:'Track mood without judging yourself, prioritize rest, and talk with someone supportive.',s:'Ask for help if low mood or anxiety is intense, lasts beyond the cycle, or makes you feel unsafe.',src:sourceWHO},
-    {c:'Mood & PMS',t:'What is PMS?',q:'premenstrual syndrome symptoms',w:'PMS is a pattern of physical or emotional symptoms that happen before a period and ease after it starts for some people.',y:'The exact causes are not fully understood; experiences differ and symptoms are not proof that every concern is PMS.',h:'A diary over a few cycles can help you and a clinician spot timing and impact.',s:'Seek advice if symptoms strongly affect school, relationships, or everyday life.',src:sourceWHO},
-    {c:'Mood & PMS',t:'Why do I get acne or cravings before a period?',q:'spots food cravings',w:'Some people notice skin or appetite changes at certain cycle times.',y:'Hormone changes can affect skin and appetite, but these also change for many other reasons.',h:'Track timing and choose skin care or foods that feel comfortable for you; no special food is required.',s:'Talk with a clinician if acne is painful, scarring, or upsetting, or eating changes worry you.',src:sourceWHO},
-    {c:'Blood & discharge',t:'Why is my period blood brown?',q:'brown blood beginning end',w:'Brown blood is often older blood that has taken longer to leave the body.',y:'It may appear when flow is lighter, including near the start or end of a period.',h:'Record when it happens and whether there are other symptoms.',s:'Get advice if bleeding between periods keeps happening, or there is fever, strong odor, pelvic pain, or another concern.',src:sourceBlood},
-    {c:'Blood & discharge',t:'Why is my period blood bright red or dark?',q:'red black color',w:'Period blood can vary in shade from bright red to dark red or brown.',y:'Flow speed and how long blood has been in the body can affect its color. Color alone usually cannot tell you whether something is wrong.',h:'Track flow, duration, and how you feel rather than color alone.',s:'Seek advice for very heavy or prolonged bleeding, severe pain, faintness, fever, or unusual discharge.',src:sourceBlood},
-    {c:'Blood & discharge',t:'Why does period blood look jelly-like? Are clots normal?',q:'clot jelly chunks',w:'Menstrual fluid can include soft clots, especially on heavier-flow days.',y:'Clots form when blood leaves faster than the body can keep it fully liquid.',h:'Notice how often clots occur and the overall bleeding pattern.',s:'Talk with a clinician about repeated large clots, especially with heavy bleeding, bleeding over 7 days, or dizziness.',src:sourceClots},
-    {c:'Blood & discharge',t:'Why am I spotting before or between periods?',q:'spotting breakthrough',w:'Spotting means a small amount of bleeding outside the main period flow.',y:'There are several possible reasons, including normal cycle variation; the pattern and context matter.',h:'Log the date, amount, and any symptoms. If you feel comfortable, tell a trusted adult.',s:'Ask a clinician if it repeats, is heavy, follows injury, or comes with pain, fever, or unusual discharge.',src:sourceAAP},
-    {c:'Blood & discharge',t:'Why did my period stop and then start again?',q:'stop start end period',w:'Flow can be lighter or intermittent, especially near the beginning or end.',y:'The uterine lining may shed at different rates; cycle patterns can vary.',h:'Record all bleeding days so the overall duration is clear.',s:'Get advice if bleeding lasts more than 7 days, is heavy, happens between periods repeatedly, or worries you.',src:sourceAAP},
-    {c:'Blood & discharge',t:'Is white or clear discharge normal?',q:'vaginal discharge before period',w:'Clear or white discharge can be a normal way the vagina stays moist and clean.',y:'Amount and texture can change across the cycle.',h:'A breathable, comfortable routine is usually enough; avoid putting scented products inside the vagina.',s:'Talk with a trusted adult or clinician about itching, burning, pain, fever, strong unpleasant odor, or unusual color.',src:'<a href="https://kidshealth.org/en/teens/vdischarge.html" target="_blank" rel="noopener">Nemours KidsHealth: discharge</a>'},
-    {c:'Blood & discharge',t:'Is yellow or green discharge normal?',q:'odor infection',w:'Discharge can vary, but yellow or green discharge can be a reason to check in, especially with other symptoms.',y:'Color alone cannot identify a cause.',h:'Notice odor, itching, pain, and timing; avoid self-treating with scented washes.',s:'Ask a clinician if discharge is unusual for you or comes with strong odor, itching, burning, pelvic pain, or fever.',src:'<a href="https://kidshealth.org/en/teens/vdischarge.html" target="_blank" rel="noopener">Nemours KidsHealth: discharge</a>'},
-    {c:'Cycle changes',t:'Why is my period late or missing?',q:'missed period no period',w:'A period can arrive later than expected, and one late cycle does not explain the cause by itself.',y:'Teen cycles can vary, especially in the first few years. Stress, illness, changes in routine, and health conditions may also affect timing.',h:'Log dates and take care of yourself; predictions are estimates. Talk to a trusted adult if you are worried.',s:'For teens, going more than 3 months without a period, or not having a first period by age 15, merits a clinician’s advice.',src:sourceAAP},
-    {c:'Cycle changes',t:'Why is my cycle irregular?',q:'early period different cycle length',w:'Cycle length can vary, especially during the first years after periods begin.',y:'The hormones that coordinate ovulation may take time to settle into a pattern; many other factors can affect timing.',h:'Count from the first day of one period to the first day of the next. Track several cycles, not just one.',s:'Talk with a clinician if there are gaps over 3 months, bleeding lasts over 7 days, cycles repeatedly come very often, or you are concerned.',src:sourceKids},
-    {c:'Cycle changes',t:'Why did my period come early?',q:'short cycle frequent',w:'A period may come earlier than an app expected because cycles naturally vary.',y:'Predictions are based on past dates and cannot know exactly when the next period will start.',h:'Log the first day of bleeding; compare patterns over several months.',s:'Ask for advice if bleeding happens very frequently, lasts over 7 days, or is heavy or painful.',src:sourceAAP},
-    {c:'Cycle changes',t:'Why did my period last only a few days?',q:'short period two days light',w:'Bleeding length can differ between people and from one cycle to another.',y:'Flow and timing vary, and a tracker cannot explain why a particular cycle changed.',h:'Log the number of bleeding days and flow level.',s:'Ask a clinician if a change persists, bleeding occurs between periods, or you have other symptoms that worry you.',src:sourceKids},
-    {c:'Cycle changes',t:'Why is my period lasting more than a week?',q:'long period prolonged bleeding',w:'Bleeding longer than 7 days is a reason to check in with a healthcare professional.',y:'There are multiple possible causes; only a clinician can assess the reason.',h:'Record dates, flow, and how often you change products to share at an appointment.',s:'Seek care, especially with heavy flow, large clots, dizziness, faintness, weakness, or unusual breathlessness.',src:sourceAAP},
-    {c:'Cycle changes',t:'Why is my period suddenly heavier or lighter?',q:'flow change',w:'Flow can vary from cycle to cycle; an unexpected change may be worth tracking.',y:'Cycle variation has many possible causes and cannot be diagnosed from a log.',h:'Record flow and product changes over time.',s:'Talk with a clinician if you often change a product every 1–2 hours, bleed longer than 7 days, or feel faint or unusually breathless.',src:sourceAAP},
-    {c:'Period care',t:'What should I do if my period starts at school?',q:'school period kit',w:'Periods can start when you are away from home, and it is okay to ask for help.',y:'Cycle estimates are not exact, so carrying supplies can make surprises less stressful.',h:'If possible, keep a period product, spare underwear, and a small bag with you. Ask a school nurse, teacher, or trusted adult for supplies.',s:'If you feel unwell or bleeding is unusually heavy, tell an adult rather than trying to manage alone.',src:sourceWHO},
-    {c:'Period care',t:'How can I prevent leaks while sleeping?',q:'night leaks sleeping position',w:'Leaks can happen; there is no sleeping position that guarantees they will not.',y:'Flow, product fit, and how long you sleep can all matter.',h:'Use a period product you are comfortable with, change it as directed, and consider dark sleepwear or a towel for peace of mind.',s:'Ask a trusted adult or clinician for help choosing products if leaks are frequent or bleeding is heavy.',src:sourceWHO},
-    {c:'Period care',t:'Can I exercise, shower, or wash my hair on my period?',q:'sports bath hygiene',w:'For most people, ordinary bathing and activities are okay during a period.',y:'Menstruation does not make your body dirty or fragile.',h:'Choose movement that feels good; rest if you need it. Wash the outside of the vulva gently; avoid internal cleansing.',s:'Stop and seek help if activity causes severe pain, faintness, or you feel unwell.',src:sourceWHO},
-    {c:'Period care',t:'Do spicy food or cold water make period blood clot?',q:'food myth cold drinks',w:'Drinking cold water does not make menstrual blood clot inside the body.',y:'Soft menstrual clots can occur naturally, particularly with heavier flow; drink temperature does not cause them.',h:'Eat and drink what feels comfortable for you; there is no required period diet.',s:'Talk with a clinician about repeated large clots or heavy bleeding.',src:sourceUNICEF},
-    {c:'Period care',t:'How do I choose period products?',q:'pads tampons period underwear cup',w:'Pads, tampons, cups, and period underwear are options; there is no single best product for everyone.',y:'Comfort, access, activity, and personal preference differ.',h:'Follow product instructions, change or clean products as directed, and choose what feels safe and comfortable.',s:'Ask a trusted adult or clinician if a product hurts, causes irritation, or you are unsure how to use it.',src:sourceWHO},
-    {c:'Cycle changes',t:'How is my next period date estimated?',q:'cycle length predict calendar ovulation',w:'A tracker estimates by looking at dates you logged; it cannot know the future exactly.',y:'Cycles naturally vary. Ovulation timing can shift, so phase and fertile-window estimates may be wrong.',h:'Log period start dates over time and treat any date range as a rough planning aid.',s:'Do not use period predictions as birth control or as proof of ovulation. A clinician can answer personal health questions.',src:sourceKids}
-  ];
-  let activeLibCat='All', activeArticle=null;
-  function renderLibrary(){
-    const q=document.getElementById('librarySearch').value.trim().toLowerCase();
-    const matches=articles.filter(a=>(activeLibCat==='All'||a.c===activeLibCat)&&(!q||(a.t+' '+a.q+' '+a.c).toLowerCase().includes(q)));
-    document.getElementById('libraryCats').innerHTML=libCats.map(c=>`<button type="button" class="${c===activeLibCat?'':'secondary'}" data-cat="${c}">${c}</button>`).join('');
-    document.querySelectorAll('#libraryCats [data-cat]').forEach(b=>b.addEventListener('click',()=>{activeLibCat=b.dataset.cat;renderLibrary()}));
-    document.getElementById('libraryList').innerHTML=matches.map(a=>`<button type="button" data-title="${encodeURIComponent(a.t)}">${a.t}</button>`).join('')||'<p class="muted-copy">No matches yet. Try a shorter search.</p>';
-    document.querySelectorAll('#libraryList [data-title]').forEach(b=>b.addEventListener('click',()=>openArticle(decodeURIComponent(b.dataset.title))));
-  }
-  function openArticle(title){
-    const a=articles.find(x=>x.t===title);if(!a)return;activeArticle=title;
-    const box=document.getElementById('libraryArticle');box.hidden=false;
-    box.innerHTML=`<div class="section-label">${a.c}</div><h3>${a.t}</h3><div class="article-meta">Common question · General education</div><h4>What is it?</h4><p>${a.w}</p><h4>Why can it happen?</h4><p>${a.y}</p><h4>What might help?</h4><p>${a.h}</p><h4>When should I get medical advice?</h4><p>${a.s}</p><p class="article-meta">Sources: ${a.src} · Source link checked 13 Dec 2026</p><button class="secondary article-helpful" type="button" id="articleHelpful">♡ Was this helpful?</button><p class="article-meta">Your answer stays on this device. It is not linked to your diary.</p>`;
-    document.getElementById('articleHelpful').addEventListener('click',e=>{const key='bcHelpful_'+title;let n=+(localStorage.getItem(key)||0)+1;localStorage.setItem(key,n);e.currentTarget.textContent='💗 Thanks for the feedback';e.currentTarget.disabled=true});
-    box.scrollIntoView({behavior:'smooth',block:'start'});
-  }
-  document.getElementById('librarySearch').addEventListener('input',renderLibrary);renderLibrary();
-
-  let calendarMonth=new Date(new Date().getFullYear(),new Date().getMonth(),1), selectedCalendarDate=new Date().toISOString().slice(0,10);
-  function dayKey(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
-  function observedStarts(){return [...new Set(entries.map(e=>e.startDate).filter(Boolean))].sort()}
-  function cyclePrediction(){
-    const starts=observedStarts(), intervals=[];
-    for(let i=1;i<starts.length;i++){const days=Math.round((new Date(starts[i]+'T00:00:00')-new Date(starts[i-1]+'T00:00:00'))/86400000);if(days>=15&&days<=90)intervals.push(days)}
-    const manual=entries.slice().reverse().map(e=>parseInt(e.cycleLength)).find(n=>n>=15&&n<=90);
-    if(starts.length){const latest=starts[starts.length-1];if(intervals.length){const sorted=intervals.slice().sort((a,b)=>a-b),mid=sorted[Math.floor(sorted.length/2)];return {date:latest,low:Math.min(...intervals),high:Math.max(...intervals),n:intervals.length}}
-      if(manual)return {date:latest,low:Math.max(15,manual-3),high:manual+3,n:0};}
-    return null;
-  }
-  function renderCalendar(){
-    const grid=document.getElementById('calendarGrid');if(!grid)return;
-    document.getElementById('calendarTitle').textContent=calendarMonth.toLocaleDateString(undefined,{month:'long',year:'numeric'});
-    const heads=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-    let html=heads.map(x=>`<div class="weekday">${x}</div>`).join('');
-    const first=new Date(calendarMonth.getFullYear(),calendarMonth.getMonth(),1), offset=(first.getDay()+6)%7, total=new Date(calendarMonth.getFullYear(),calendarMonth.getMonth()+1,0).getDate();
-    const prediction=cyclePrediction(), logged=new Map();
-    const predictionText=document.getElementById('calendarPredictionText');
-    if(prediction){const lo=new Date(prediction.date+'T00:00:00'),hi=new Date(prediction.date+'T00:00:00');lo.setDate(lo.getDate()+prediction.low);hi.setDate(hi.getDate()+prediction.high);const fmt={month:'short',day:'numeric'};predictionText.textContent=`Next period estimate: ${lo.toLocaleDateString(undefined,fmt)}${dayKey(lo)===dayKey(hi)?'':' – '+hi.toLocaleDateString(undefined,fmt)} (rough range).`;}
-    else predictionText.textContent='Add period start dates to see a rough estimate.';
-    entries.forEach(e=>{if(e.logDate||e.startDate)logged.set(e.logDate||e.startDate,e)});
-    for(let i=0;i<offset;i++)html+='<span></span>';
-    for(let day=1;day<=total;day++){
-      const d=new Date(calendarMonth.getFullYear(),calendarMonth.getMonth(),day),key=dayKey(d),e=logged.get(key);
-      const period=entries.some(x=>x.startDate&&(()=>{const s=new Date(x.startDate+'T00:00:00'), end=new Date(s);end.setDate(end.getDate()+(parseInt(x.periodLength)||1)-1);return d>=s&&d<=end})());
-      let pred=false;if(prediction){const base=new Date(prediction.date+'T00:00:00');for(let cyc=0;cyc<4;cyc++){const lo=new Date(base),hi=new Date(base);lo.setDate(lo.getDate()+prediction.low+cyc*((prediction.low+prediction.high)/2));hi.setDate(hi.getDate()+prediction.high+cyc*((prediction.low+prediction.high)/2));if(d>=lo&&d<=hi){pred=true;break}}}
-      const cls=['calendar-day',period?'period':'',pred?'predicted':'',key===dayKey(new Date())?'today':'',key===selectedCalendarDate?'selected':''].filter(Boolean).join(' ');
-      html+=`<button type="button" class="${cls}" data-date="${key}" aria-label="${d.toLocaleDateString()}${period?', logged period':''}${e?', saved entry':''}">${day}</button>`;
-    }
-    grid.innerHTML=html;
-    grid.querySelectorAll('[data-date]').forEach(b=>b.addEventListener('click',()=>{selectedCalendarDate=b.dataset.date;document.getElementById('calendarDayInfo').textContent=logged.has(selectedCalendarDate)?`Saved entry: ${logged.get(selectedCalendarDate).flow||'flow not logged'} flow${logged.get(selectedCalendarDate).symptoms?.length?' · '+logged.get(selectedCalendarDate).symptoms.join(', '):''}`:'No diary entry saved for this day.';renderCalendar()}));
-  }
-  document.getElementById('calendarPrev').addEventListener('click',()=>{calendarMonth.setMonth(calendarMonth.getMonth()-1);renderCalendar()});
-  document.getElementById('calendarNext').addEventListener('click',()=>{calendarMonth.setMonth(calendarMonth.getMonth()+1);renderCalendar()});
-  document.querySelectorAll('[data-jump-log]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('logDate').value=selectedCalendarDate;showTab('log')}));
-
-  const prepKey='binnieClinicPrepV2', defaults=['Period products','Spare underwear','Comfortable clothes','Water bottle','Small bag or pouch'];
-  function getPrep(){try{return JSON.parse(localStorage.getItem(prepKey))||defaults.map((text,i)=>({text,done:false,id:'d'+i}))}catch(e){return defaults.map((text,i)=>({text,done:false,id:'d'+i}))}}
-  let prep=getPrep();
-  function savePrep(){localStorage.setItem(prepKey,JSON.stringify(prep));renderPrep()}
-  function renderPrep(){document.getElementById('prepChecklist').innerHTML=prep.map((x,i)=>`<label><input type="checkbox" data-prep="${i}" ${x.done?'checked':''}><span style="text-decoration:${x.done?'line-through':'none'}">${x.text}</span><button type="button" class="ghost" data-remove-prep="${i}" aria-label="Remove ${x.text}">×</button></label>`).join('');document.querySelectorAll('[data-prep]').forEach(c=>c.addEventListener('change',()=>{prep[+c.dataset.prep].done=c.checked;savePrep()}));document.querySelectorAll('[data-remove-prep]').forEach(b=>b.addEventListener('click',()=>{prep.splice(+b.dataset.removePrep,1);savePrep()}))}
-  document.getElementById('addPrepBtn').addEventListener('click',()=>{const v=document.getElementById('customPrepInput').value.trim();if(v){prep.push({text:v,done:false,id:Date.now()});document.getElementById('customPrepInput').value='';savePrep()}});renderPrep();
-
-  const customSymptomKey='binnieClinicCustomSymptoms';
-  function renderCustomSymptoms(){let list=[];try{list=JSON.parse(localStorage.getItem(customSymptomKey)||'[]')}catch(e){}const grid=document.getElementById('symptomGrid');grid.querySelectorAll('[data-custom="1"]').forEach(x=>x.remove());list.forEach(name=>{const chip=document.createElement('div');chip.className='symptom-chip';chip.dataset.symptom=name;chip.dataset.custom='1';chip.textContent=name;chip.setAttribute('role','checkbox');chip.setAttribute('aria-checked','false');chip.tabIndex=0;const toggle=()=>{chip.classList.toggle('active');if(selectedSymptoms.has(name))selectedSymptoms.delete(name);else selectedSymptoms.add(name);chip.setAttribute('aria-checked',String(chip.classList.contains('active')))};chip.addEventListener('click',toggle);chip.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});grid.appendChild(chip)})}
-  renderCustomSymptoms();
-  document.getElementById('addSymptomBtn').addEventListener('click',()=>{const v=document.getElementById('customSymptomInput').value.trim();if(!v)return;let list=[];try{list=JSON.parse(localStorage.getItem(customSymptomKey)||'[]')}catch(e){}if(!list.some(s=>s.toLowerCase()===v.toLowerCase())){list.push(v);localStorage.setItem(customSymptomKey,JSON.stringify(list));renderCustomSymptoms()}document.getElementById('customSymptomInput').value=''});
-
-  function renderInsights(){
-    const dates=observedStarts(),gaps=[];for(let i=1;i<dates.length;i++){const n=Math.round((new Date(dates[i]+'T00:00:00')-new Date(dates[i-1]+'T00:00:00'))/86400000);if(n>=15&&n<=90)gaps.push(n)}
-    const dur=entries.map(e=>parseInt(e.periodLength)).filter(n=>n>0&&n<=14),sym={};entries.forEach(e=>(e.symptoms||[]).forEach(s=>sym[s]=(sym[s]||0)+1));
-    const average=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):null;
-    document.getElementById('insightsNote').textContent=`Based on ${dates.length} unique period start date${dates.length===1?'':'s'} and ${entries.length} diary entries stored on this device. A small sample is only a rough pattern.`;
-    const rows=[['Avg cycle',average(gaps)?average(gaps)+' days':'Need 2+ starts'],['Avg period',average(dur)?average(dur)+' days':'Not logged'],...Object.entries(sym).sort((a,b)=>b[1]-a[1]).slice(0,5)];
-    const top=Math.max(1,...rows.slice(2).map(x=>x[1]));document.getElementById('insightBars').innerHTML=rows.map((r,i)=>`<div class="insight-row"><span>${r[0]}</span>${i<2?`<span>${r[1]}</span><span></span>`:`<span class="insight-track"><span class="insight-fill" style="display:block;width:${Math.round(r[1]/top*100)}%"></span></span><b>${r[1]}</b>`}</div>`).join('');
-  }
-  function escapeText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-  document.getElementById('diarySearch').addEventListener('input',()=>renderEntries());
-  const oldRenderEntries=renderEntries;
-  renderEntries=function(){oldRenderEntries();const q=document.getElementById('diarySearch').value.trim().toLowerCase();if(q)document.querySelectorAll('#entriesList .diary-entry').forEach(el=>{el.style.display=el.textContent.toLowerCase().includes(q)?'':'none'});renderCalendar();renderInsights()};
-  document.getElementById('exportDataBtn').addEventListener('click',()=>{let customSymptoms=[];try{customSymptoms=JSON.parse(localStorage.getItem(customSymptomKey)||'[]')}catch(e){}const data={exportedAt:new Date().toISOString(),entries,checklist:prep,customSymptoms};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='binnie-clinic-private-backup.json';a.click();URL.revokeObjectURL(a.href)});
-  document.getElementById('importDataBtn').addEventListener('click',()=>document.getElementById('importDataFile').click());
-  document.getElementById('importDataFile').addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!Array.isArray(data.entries)||!data.entries.every(x=>x&&typeof x==='object'))throw new Error('This file does not look like a Binnie Clinic backup.');if(!confirm(`Replace your ${entries.length} saved diary entries with ${data.entries.length} entries from this backup?`))return;entries=data.entries.map((x,i)=>({id:String(x.id??('import-'+i)),startDate:typeof x.startDate==='string'?x.startDate:'',logDate:typeof x.logDate==='string'?x.logDate:'',flow:typeof x.flow==='string'?x.flow:'',periodLength:x.periodLength??'',cycleLength:x.cycleLength??'',mood:typeof x.mood==='string'?x.mood:'',symptoms:Array.isArray(x.symptoms)?x.symptoms.filter(s=>typeof s==='string'):[],notes:typeof x.notes==='string'?x.notes:''}));saveEntries();if(Array.isArray(data.checklist)){prep=data.checklist.filter(x=>x&&typeof x.text==='string').map((x,i)=>({text:x.text.slice(0,48),done:!!x.done,id:x.id??i}));savePrep()}if(Array.isArray(data.customSymptoms))localStorage.setItem(customSymptomKey,JSON.stringify(data.customSymptoms.filter(x=>typeof x==='string').map(x=>x.slice(0,32))));renderCustomSymptoms();updateStats();renderEntries();renderCalendar();renderInsights();showToast('Backup restored on this device 💗')}catch(err){alert(err.message||'Could not read that backup file.')}finally{e.target.value=''}});
-  const prefKeys={size:'binnieClinicTextScale',contrast:'binnieClinicContrast',motion:'binnieClinicReduceMotion'};
-  function applyA11y(){document.documentElement.style.fontSize=localStorage.getItem(prefKeys.size)==='large'?'18px':'';document.body.classList.toggle('high-contrast',localStorage.getItem(prefKeys.contrast)==='1');document.body.classList.toggle('reduce-motion',localStorage.getItem(prefKeys.motion)==='1');document.getElementById('textSizeBtn').setAttribute('aria-pressed',String(localStorage.getItem(prefKeys.size)==='large'));document.getElementById('contrastBtn').setAttribute('aria-pressed',String(localStorage.getItem(prefKeys.contrast)==='1'));document.getElementById('motionBtn').setAttribute('aria-pressed',String(localStorage.getItem(prefKeys.motion)==='1'))}
-  document.getElementById('textSizeBtn').addEventListener('click',()=>{localStorage.setItem(prefKeys.size,localStorage.getItem(prefKeys.size)==='large'?'normal':'large');applyA11y()});
-  document.getElementById('contrastBtn').addEventListener('click',()=>{localStorage.setItem(prefKeys.contrast,localStorage.getItem(prefKeys.contrast)==='1'?'0':'1');applyA11y()});
-  document.getElementById('motionBtn').addEventListener('click',()=>{localStorage.setItem(prefKeys.motion,localStorage.getItem(prefKeys.motion)==='1'?'0':'1');applyA11y()});applyA11y();
-  document.getElementById('printSummaryBtn').addEventListener('click',()=>{const summary=entries.slice().sort((a,b)=>(a.logDate||a.startDate||'').localeCompare(b.logDate||b.startDate||''));const w=window.open('','_blank');if(!w){showToast('Allow pop-ups to print your summary');return}w.document.write(`<title>Binnie Clinic visit summary</title><h1>My cycle and symptom notes</h1><p>Bring this private summary to a health visit if useful. It is not a diagnosis.</p><ul>${summary.map(e=>`<li>${escapeText(e.logDate||e.startDate||'')} · ${escapeText(e.flow||'flow not logged')} · ${escapeText((e.symptoms||[]).join(', ')||'no symptoms logged')} · ${escapeText(e.mood||'')} · ${escapeText(e.notes||'')}</li>`).join('')}</ul><p>Created ${new Date().toLocaleDateString()}</p>`);w.document.close();w.print()});
-  document.getElementById('offlineStatus').textContent='Offline status: '+(navigator.onLine?'online':'offline; saved entries remain on this device');
-  window.addEventListener('online',()=>document.getElementById('offlineStatus').textContent='Offline status: online');window.addEventListener('offline',()=>document.getElementById('offlineStatus').textContent='Offline status: offline; saved entries remain on this device');
-  const _oldSave=saveEntries;
-  document.getElementById('saveBtn').addEventListener('click',()=>setTimeout(()=>{renderCalendar();renderInsights()},0));
-  document.getElementById('confirmClearData').addEventListener('click',()=>{localStorage.removeItem(prepKey)});
-  renderCalendar();renderInsights();showTab('home');
-
-  // ---------------- STAY Garden: opt-in Supabase community ----------------
-  const GARDEN_CONFIG=window.BINNIE_GARDEN_CONFIG||{};
-  const GARDEN_SKZOOS=[
-    {id:'wolfchan',name:'Wolf Chan',emoji:'🐺'},
-    {id:'leebit',name:'Leebit',emoji:'🐰'},
-    {id:'dwaekki',name:'DWAEKKI',emoji:'🐷🐰'},
-    {id:'jiniret',name:'Jiniret',emoji:'🦙'},
-    {id:'hanquokka',name:'HAN QUOKKA',emoji:'🐿️'},
-    {id:'bbokari',name:'BbokAri',emoji:'🐥'},
-    {id:'puppym',name:'PuppyM',emoji:'🐶'},
-    {id:'foxiny',name:'FoxI.N',emoji:'🦊'}
-  ];
-  const GARDEN_SEASONS=['stymas','love','spring','birthday'];
-  let gardenClient=null,gardenUser=null,gardenProfile=null,gardenRows=[],gardenCaptchaToken='',gardenCaptchaWidget=null,gardenRecipient=null,gardenSkzoo='wolfchan',gardenFilter='all',gardenSeason='spring';
-  const GARDEN_TREE_SETTINGS_KEY='binnieGardenTreeSettings';
-  const GARDEN_BACKDROPS=['winter-village','winter-street','pink-snow-village','cozy-fireplace'];
-  let gardenTreeSettings={color:'#168950',backdrop:'cozy-fireplace'};
-  try{const saved=JSON.parse(localStorage.getItem(GARDEN_TREE_SETTINGS_KEY)||'{}');if(/^#[0-9a-f]{6}$/i.test(saved.color||''))gardenTreeSettings.color=saved.color;if(GARDEN_BACKDROPS.includes(saved.backdrop))gardenTreeSettings.backdrop=saved.backdrop}catch(e){}
-  const gardenStatus=document.getElementById('gardenStatus');
-  function gardenSay(message){gardenStatus.textContent=message}
-  function applyGardenTreeSettings(){document.getElementById('gardenFluffyTree').style.setProperty('--tree-color',gardenTreeSettings.color);document.getElementById('gardenTreeColor').value=gardenTreeSettings.color;const positions={'winter-village':'center 52%','winter-street':'center center','pink-snow-village':'center center','cozy-fireplace':'82% center'};const stage=document.getElementById('gardenPersonalTree');stage.style.backgroundImage=`url('garden-assets/${gardenTreeSettings.backdrop}.png')`;stage.style.backgroundPosition=positions[gardenTreeSettings.backdrop]||'center';document.querySelectorAll('[data-tree-backdrop]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.treeBackdrop===gardenTreeSettings.backdrop)))}
-  function saveGardenTreeSettings(){localStorage.setItem(GARDEN_TREE_SETTINGS_KEY,JSON.stringify(gardenTreeSettings))}
-  function renderGardenTreeOrnaments(messages=[]){const layer=document.getElementById('gardenTreeOrnaments');layer.replaceChildren();const anchors=[[10,20],[67,23],[1,41],[74,42],[11,58],[70,62],[27,76],[58,80]];const gifts=messages.length?messages.slice(0,8):GARDEN_SKZOOS.map(a=>({garden_ornaments:{skzoo_slug:a.id}}));gifts.forEach((m,i)=>{const slug=m.garden_ornaments?.skzoo_slug||m.skzoo_slug||'wolfchan';const img=document.createElement('img');img.className='tree-ornament';img.src=`garden-assets/ornament-${slug}.png`;img.alt=`${gardenAnimal(slug).name} wreath ornament`;img.style.left=`${anchors[i%anchors.length][0]}%`;img.style.top=`${anchors[i%anchors.length][1]}%`;layer.appendChild(img)});document.getElementById('gardenTreeGiftStatus').textContent=messages.length?`${messages.length} approved private gift${messages.length===1?'':'s'} on your tree`:'Sample SKZOO ornaments · approved gifts will appear here'}
-  function gardenSeasonForDate(){const m=new Date().getMonth()+1;if(m===12)return 'stymas';if(m===2)return 'love';if(m>=3&&m<=5)return 'spring';return 'spring'}
-  function setGardenSeason(value){gardenSeason=value==='auto'?gardenSeasonForDate():value;document.getElementById('gardenScene').dataset.season=gardenSeason;renderGardenWorld(gardenRows)}
-  function loadGardenScript(src,ready){return new Promise((resolve,reject)=>{if(ready())return resolve();const existing=document.querySelector(`script[src="${src}"]`);if(existing){existing.addEventListener('load',()=>resolve(),{once:true});existing.addEventListener('error',()=>reject(new Error('Could not load a Garden service.')),{once:true});return}const script=document.createElement('script');script.src=src;script.async=true;script.onload=resolve;script.onerror=()=>reject(new Error('Could not load a Garden service.'));document.head.appendChild(script)})}
-  async function gardenConnect(){
-    if(!GARDEN_CONFIG.supabaseUrl||!GARDEN_CONFIG.publishableKey)throw new Error('Garden preview only: add your Supabase URL and publishable key in garden-config.js, then apply the Garden database setup.');
-    if(!gardenClient){await loadGardenScript('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2',()=>!!window.supabase?.createClient);gardenClient=window.supabase.createClient(GARDEN_CONFIG.supabaseUrl,GARDEN_CONFIG.publishableKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}})}
-    return gardenClient
-  }
-  function gardenAnimal(id){return GARDEN_SKZOOS.find(x=>x.id===id)||GARDEN_SKZOOS[0]}
-  function renderGardenCollections(){const box=document.getElementById('gardenCollections');box.replaceChildren();const all=document.createElement('button');all.type='button';all.className='garden-collection'+(gardenFilter==='all'?' active':'');all.innerHTML='<span class="animal">🌳</span>All ornaments';all.addEventListener('click',()=>{gardenFilter='all';renderGardenCollections();renderGardenWorld(gardenRows)});box.appendChild(all);GARDEN_SKZOOS.forEach(a=>{const b=document.createElement('button');b.type='button';b.className='garden-collection'+(gardenFilter===a.id?' active':'');const icon=document.createElement('span');icon.className='animal';icon.textContent=a.emoji;b.append(icon,document.createTextNode(a.name));b.addEventListener('click',()=>{gardenFilter=a.id;renderGardenCollections();renderGardenWorld(gardenRows)});box.appendChild(b)})}
-  function makeGardenGiftButton(gift){const b=document.createElement('button');b.type='button';b.className='garden-orb';const img=document.createElement('img');img.src=`garden-assets/ornament-${gift.skzoo_slug}.png`;img.alt='';b.appendChild(img);b.setAttribute('aria-label',`${gardenAnimal(gift.skzoo_slug).name} ornament, contributed by ${gift.contributor_display||'a STAY'}`);b.addEventListener('click',()=>openGardenComposer(gift));return b}
-  function renderGardenWorld(rows){
-    const visible=(rows||[]).filter(g=>gardenFilter==='all'||g.skzoo_slug===gardenFilter);
-    const orbit=document.getElementById('gardenOrbit'),list=document.getElementById('gardenPublicList');orbit.replaceChildren();list.replaceChildren();
-    visible.slice(0,12).forEach(g=>orbit.appendChild(makeGardenGiftButton(g)));
-    if(!visible.length){const empty=document.createElement('div');empty.className='garden-status';empty.textContent=GARDEN_CONFIG.supabaseUrl?'No approved ornaments in this collection yet. Be the first to leave a kind gift.':'These eight collections are ready. Real community ornaments will appear after the shared Garden is connected.';list.appendChild(empty);document.getElementById('gardenWorldStatus').textContent='Choose an SKZOO collection to explore.';return}
-    document.getElementById('gardenWorldStatus').textContent=`${visible.length} public ornament${visible.length===1?'':'s'} · private notes stay tucked away`;
-    visible.slice(0,40).forEach(g=>{
-      const card=document.createElement('div');card.className='garden-item';
-      const title=document.createElement('b');title.textContent=`${gardenAnimal(g.skzoo_slug).emoji} ${gardenAnimal(g.skzoo_slug).name} ornament`;
-      const meta=document.createElement('div');meta.textContent=`On ${g.tree_display||'a STAY'}’s tree · gifted by ${g.contributor_display||'a STAY'} · ${g.season||'garden'} season`;
-      const actions=document.createElement('div');actions.className='garden-item-actions';
-      const giftBtn=document.createElement('button');giftBtn.type='button';giftBtn.textContent='Leave a private gift';giftBtn.addEventListener('click',()=>openGardenComposer(g));
-      const reportBtn=document.createElement('button');reportBtn.type='button';reportBtn.className='secondary';reportBtn.textContent='Report ornament';reportBtn.addEventListener('click',()=>reportGarden(g.ornament_id,null));
-      actions.append(giftBtn,reportBtn);
-      if(g.contributor_id&&g.contributor_id!==gardenUser?.id){const blockBtn=document.createElement('button');blockBtn.type='button';blockBtn.className='ghost';blockBtn.textContent='Block contributor';blockBtn.addEventListener('click',()=>blockGardenUser(g.contributor_id));actions.appendChild(blockBtn)}
-      card.append(title,meta,actions);list.appendChild(card)
-    })
-  }
-  function renderGardenChoices(){const box=document.getElementById('gardenChoices');box.replaceChildren();GARDEN_SKZOOS.forEach(a=>{const b=document.createElement('button');b.type='button';b.className='garden-choice';b.setAttribute('aria-pressed',String(gardenSkzoo===a.id));b.textContent=`${a.emoji} ${a.name}`;b.addEventListener('click',()=>{gardenSkzoo=a.id;renderGardenChoices()});box.appendChild(b)})}
-  function openGardenComposer(gift){gardenRecipient=gift.recipient_tree_id;document.getElementById('gardenRecipientLabel').textContent=`Your gift will be placed on ${gift.tree_display||'a STAY'}’s tree. The note is private after moderator approval.`;document.getElementById('gardenComposer').hidden=false;renderGardenChoices();document.getElementById('gardenComposer').scrollIntoView({behavior:'smooth',block:'center'});if(!gardenUser)gardenSay('Join the Garden above before sending a private gift.')}
-  document.getElementById('gardenCancelCompose').addEventListener('click',()=>{document.getElementById('gardenComposer').hidden=true;gardenRecipient=null});
-  document.getElementById('gardenMessage').addEventListener('input',e=>document.getElementById('gardenMessageCount').textContent=`${e.target.value.length} / 280`);
-  function addGardenItem(parent,animal,headline,body,actions){const card=document.createElement('div');card.className='garden-item';const h=document.createElement('b');h.textContent=`${animal.emoji} ${headline}`;const p=document.createElement('p');p.textContent=body;card.append(h,p);if(actions){const row=document.createElement('div');row.className='garden-item-actions';actions.forEach(a=>row.appendChild(a));card.appendChild(row)}parent.appendChild(card)}
-  function gardenAction(label,className,handler){const b=document.createElement('button');b.type='button';b.className=className||'secondary';b.textContent=label;b.addEventListener('click',handler);return b}
-  async function gardenLoadPrivate(){if(!gardenClient||!gardenUser)return;
-    const tree=document.getElementById('gardenMyTree'),sent=document.getElementById('gardenMyGifts');tree.replaceChildren();sent.replaceChildren();
-    const [received,sentResult]=await Promise.all([
-      gardenClient.from('garden_private_messages').select('id,ornament_id,sender_id,message_text,moderation_status,created_at,garden_ornaments!inner(skzoo_slug,season)').eq('recipient_id',gardenUser.id).eq('moderation_status','approved').order('created_at',{ascending:false}).limit(50),
-      gardenClient.from('garden_private_messages').select('id,ornament_id,recipient_id,message_text,moderation_status,created_at,garden_ornaments!inner(skzoo_slug,season)').eq('sender_id',gardenUser.id).order('created_at',{ascending:false}).limit(50)
-    ]);
-    if(received.error){tree.textContent='Your tree could not load right now.'}else{renderGardenTreeOrnaments(received.data||[]);if(!received.data.length)tree.textContent='No approved gifts yet. Your tree is ready for kind notes.';else received.data.forEach(m=>{const a=gardenAnimal(m.garden_ornaments?.skzoo_slug);addGardenItem(tree,a,`Private note from a STAY · ${new Date(m.created_at).toLocaleDateString()}`,m.message_text,[gardenAction('Report note','secondary',()=>reportGarden(null,m.id))])})}
-    if(sentResult.error){sent.textContent='Your gifts could not load right now.'}else if(!sentResult.data.length){sent.textContent='You have not sent a gift yet.'}else sentResult.data.forEach(m=>{const a=gardenAnimal(m.garden_ornaments?.skzoo_slug);const state=m.moderation_status==='pending'?'Waiting for moderator review':m.moderation_status==='approved'?'Delivered privately':'Not delivered';addGardenItem(sent,a,`${state} · ${new Date(m.created_at).toLocaleDateString()}`,m.message_text,[gardenAction('Delete my note','secondary',async()=>{if(!confirm('Delete this note for both people?'))return;const {error}=await gardenClient.from('garden_private_messages').delete().eq('id',m.id);if(error)gardenSay(error.message);else{gardenSay('Your note was deleted.');gardenLoadPrivate()}})])})
-  }
-  async function gardenLoadModerator(){if(!gardenClient||!gardenUser)return;const {data,error}=await gardenClient.rpc('garden_moderation_queue');if(error){document.getElementById('gardenModPanel').hidden=true;return}document.getElementById('gardenModPanel').hidden=false;const list=document.getElementById('gardenModQueue');list.replaceChildren();if(!data?.length){list.textContent='The review queue is clear.';return}data.forEach(item=>{const actions=[gardenAction('Approve','',()=>moderateGardenGift(item.ornament_id,true)),gardenAction('Reject','secondary',()=>moderateGardenGift(item.ornament_id,false))];addGardenItem(list,gardenAnimal(item.skzoo_slug),`${item.sender_code||'STAY'} → ${item.recipient_code||'STAY'} · ${item.report_count||0} report(s)`,item.message_text||'No note text',actions)})}
-  async function gardenLoadWorld(){const {data,error}=await gardenClient.rpc('garden_public_world');if(error){gardenSay('Garden service is set up, but the public world could not load. Check the setup guide and database policies.');return}gardenRows=data||[];renderGardenWorld(gardenRows);gardenSay(`Connected Garden · ${gardenRows.length} approved public ornament${gardenRows.length===1?'':'s'}.`)}
-  async function gardenLoadProfile(){if(!gardenClient||!gardenUser)return;const {data,error}=await gardenClient.from('garden_profiles').select('id,public_code,tree_key,show_contributor,accept_messages,tree_color,tree_backdrop').eq('id',gardenUser.id).maybeSingle();if(error||!data){gardenSay('Garden profile is not ready. Apply the SQL setup and reload.');return}gardenProfile=data;if(/^#[0-9a-f]{6}$/i.test(data.tree_color||''))gardenTreeSettings.color=data.tree_color;if(GARDEN_BACKDROPS.includes(data.tree_backdrop))gardenTreeSettings.backdrop=data.tree_backdrop;localStorage.setItem(GARDEN_TREE_SETTINGS_KEY,JSON.stringify(gardenTreeSettings));applyGardenTreeSettings();document.getElementById('gardenJoinBtn').hidden=true;document.getElementById('gardenProfileSettings').hidden=false;document.getElementById('gardenHandle').textContent=`Your private Garden code: ${data.public_code}`;document.getElementById('gardenShowHandle').checked=data.show_contributor;document.getElementById('gardenAcceptMessages').checked=data.accept_messages;await gardenLoadPrivate();gardenLoadModerator()}
-  async function gardenInit(){
-    renderGardenCollections();renderGardenChoices();setGardenSeason('auto');
-    if(!GARDEN_CONFIG.supabaseUrl||!GARDEN_CONFIG.publishableKey){gardenSay('Preview mode — connect Supabase to see shared ornaments and send gifts.');return}
-    try{const c=await gardenConnect();await gardenLoadWorld();const {data}=await c.auth.getSession();gardenUser=data.session?.user||null;if(gardenUser)await gardenLoadProfile();else gardenSay('Shared Garden connected · Join with an anonymous profile to send or receive private gifts.');c.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>{gardenUser=session?.user||null;if(gardenUser)gardenLoadProfile();else{gardenProfile=null;document.getElementById('gardenJoinBtn').hidden=false;document.getElementById('gardenProfileSettings').hidden=true}},0)})}catch(e){gardenSay(e.message||'Garden is temporarily unavailable.')}
-  }
-  async function gardenRenderCaptcha(){if(!GARDEN_CONFIG.turnstileSiteKey){gardenSay('Garden setup needs a Cloudflare Turnstile site key before accounts can be created.');return false}try{await loadGardenScript('https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit',()=>!!window.turnstile?.render);if(gardenCaptchaWidget!==null)return true;gardenCaptchaWidget=window.turnstile.render('#gardenTurnstile',{sitekey:GARDEN_CONFIG.turnstileSiteKey,callback:t=>{gardenCaptchaToken=t;gardenSay('Verification complete. Tap Join Garden to continue.')},'expired-callback':()=>gardenCaptchaToken='','error-callback':()=>gardenCaptchaToken=''});return true}catch(e){gardenSay(e.message);return false}}
-  document.getElementById('gardenJoinBtn').addEventListener('click',async()=>{if(!document.getElementById('gardenOptIn').checked){gardenSay('Please read the privacy note and opt in before joining.');return}try{const c=await gardenConnect();if(!gardenCaptchaToken){await gardenRenderCaptcha();gardenSay('Complete the CAPTCHA, then tap Join Garden.');return}const {data,error}=await c.auth.signInAnonymously({options:{captchaToken:gardenCaptchaToken}});gardenCaptchaToken='';if(error)throw error;gardenUser=data.user;await gardenLoadProfile();gardenSay('Your private Garden profile is ready. You can change your display and message settings below.')}catch(e){gardenSay(e.message||'Could not join the Garden.')}});
-  document.getElementById('gardenSaveProfile').addEventListener('click',async()=>{if(!gardenClient||!gardenUser)return;const {error}=await gardenClient.from('garden_profiles').update({show_contributor:document.getElementById('gardenShowHandle').checked,accept_messages:document.getElementById('gardenAcceptMessages').checked,tree_color:gardenTreeSettings.color,tree_backdrop:gardenTreeSettings.backdrop}).eq('id',gardenUser.id);if(error)gardenSay(error.message);else{gardenSay('Garden privacy and tree settings saved.');gardenLoadWorld()}});
-  document.getElementById('gardenSendBtn').addEventListener('click',async()=>{if(!gardenUser){gardenSay('Join the Garden before sending a gift.');return}if(!gardenRecipient)return;const message=document.getElementById('gardenMessage').value.trim();if(message.length<2){gardenSay('Write a short kind note first.');return}try{const {error}=await gardenClient.rpc('garden_submit_gift',{p_recipient_tree_id:gardenRecipient,p_skzoo_slug:gardenSkzoo,p_season:gardenSeason,p_message:message});if(error)throw error;document.getElementById('gardenMessage').value='';document.getElementById('gardenMessageCount').textContent='0 / 280';document.getElementById('gardenComposer').hidden=true;gardenRecipient=null;gardenSay('Gift sent to the moderator queue. It will appear privately after approval.');await gardenLoadPrivate()}catch(e){gardenSay(e.message||'Could not send the gift.')}});
-  async function reportGarden(ornamentId,messageId){if(!gardenUser){gardenSay('Join the Garden to report content.');return}const reason=prompt('Choose a reason by number:\n1 Harassment\n2 Personal contact information\n3 Spam\n4 Other concern');if(!reason)return;const safeReason=({'1':'harassment','2':'personal_info','3':'spam','4':'other'})[reason.trim()];if(!safeReason){gardenSay('Enter 1, 2, 3, or 4.');return}const {error}=await gardenClient.rpc('garden_report_content',{p_ornament_id:ornamentId,p_message_id:messageId,p_reason:safeReason});gardenSay(error?error.message:'Report sent to Garden moderators. Thank you.');if(!error)gardenLoadModerator()}
-  async function blockGardenUser(userId){if(!gardenUser)return;if(!confirm('Block this contributor? They will not be able to send gifts to your tree, and you will not receive notes from them.'))return;const {error}=await gardenClient.from('garden_blocks').insert({blocker_id:gardenUser.id,blocked_id:userId});gardenSay(error?(error.code==='23505'?'This contributor is already blocked.':error.message):'Contributor blocked.');if(!error){gardenRows=gardenRows.filter(x=>x.contributor_id!==userId&&x.contributor_id!==gardenUser.id);renderGardenWorld(gardenRows)}}
-  async function moderateGardenGift(ornamentId,approved){const {error}=await gardenClient.rpc('garden_moderate_gift',{p_ornament_id:ornamentId,p_approved:approved});if(error){gardenSay(error.message);return}gardenSay(approved?'Gift approved.':'Gift rejected.');gardenLoadModerator();gardenLoadWorld()}
-  document.getElementById('gardenSeason').addEventListener('change',e=>setGardenSeason(e.target.value));
-  document.getElementById('gardenTreeColor').addEventListener('input',e=>{gardenTreeSettings.color=e.target.value;applyGardenTreeSettings();saveGardenTreeSettings()});
-  document.querySelectorAll('[data-tree-backdrop]').forEach(b=>b.addEventListener('click',()=>{gardenTreeSettings.backdrop=b.dataset.treeBackdrop;applyGardenTreeSettings();saveGardenTreeSettings()}));
-  applyGardenTreeSettings();renderGardenTreeOrnaments();
-  gardenInit();
 
   // ================= INSTALL BINNIE CLINIC =================
   (function(){
@@ -2517,7 +2101,127 @@
       }, 'image/png');
     });
   })();
+
+  // ===== Calendar =====
+  let calView = new Date(); calView.setDate(1);
+  const dayKey = d => d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+  window.renderCalendar = function(){
+    const grid = document.getElementById('calGrid'); if(!grid) return;
+    const period = new Set(), pred = new Set();
+    const list = entries.filter(e=>e.startDate).sort((a,b)=>a.startDate.localeCompare(b.startDate));
+    list.forEach(e=>{
+      const st = new Date(e.startDate+'T00:00:00'), len = Math.max(1, parseInt(e.periodLength)||5);
+      for(let i=0;i<len;i++){ const d=new Date(st); d.setDate(d.getDate()+i); period.add(dayKey(d)); }
+    });
+    if(list.length){
+      const e=list[list.length-1], st=new Date(e.startDate+'T00:00:00');
+      const cyc=parseInt(e.cycleLength)||28, len=Math.max(1,parseInt(e.periodLength)||5);
+      for(let c=1;c<=3;c++) for(let i=0;i<len;i++){ const d=new Date(st); d.setDate(d.getDate()+cyc*c+i); pred.add(dayKey(d)); }
+    }
+    const y=calView.getFullYear(), m=calView.getMonth(), todayK=dayKey(new Date());
+    document.getElementById('calTitle').textContent = calView.toLocaleString(undefined,{month:'long',year:'numeric'});
+    let h = ['S','M','T','W','T','F','S'].map(x=>'<div class="cal-dow">'+x+'</div>').join('');
+    const first=new Date(y,m,1).getDay(), days=new Date(y,m+1,0).getDate();
+    for(let i=0;i<first;i++) h+='<div></div>';
+    for(let d=1;d<=days;d++){
+      const k=y+'-'+(m+1)+'-'+d;
+      h+='<div class="cal-day'+(period.has(k)?' period':pred.has(k)?' pred':'')+(k===todayK?' today':'')+'">'+d+'</div>';
+    }
+    grid.innerHTML=h;
+  };
+  document.getElementById('calPrev').onclick=()=>{calView.setMonth(calView.getMonth()-1);renderCalendar();};
+  document.getElementById('calNext').onclick=()=>{calView.setMonth(calView.getMonth()+1);renderCalendar();};
+  renderCalendar();
+</script>
+<script type="module">
+const stage=document.getElementById('treeStage'); if(stage){
+const KEY='binnieTree', NAMES=['hanquokka','wolfchan','bbokari','leebit','puppym','jiniret','dwaekki','foxin'];
+const DEF={hsv:[0.38,0.75,0.8],bg:'/tree-bg-fireplace-room.jpg',orn:NAMES.map((n,i)=>({n,y:1.6+i*0.7,a:i*2.4}))};
+let st; try{st=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){st=DEF}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const hsv2hex=(h,s,v)=>{const f=n=>{const k=(n+h*6)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return (Math.round(f(5)*255)<<16)|(Math.round(f(3)*255)<<8)|Math.round(f(1)*255)};
+stage.style.backgroundImage='url('+st.bg+')';
+const bgBtns=[...document.querySelectorAll('#bgPick button')];
+const markBg=()=>bgBtns.forEach(b=>b.classList.toggle('on',b.dataset.bg===st.bg)); markBg();
+const tray=document.getElementById('ornTray');
+NAMES.forEach(n=>{const b=document.createElement('button');b.type='button';b.innerHTML='<img src="/ornaments/'+n+'.png" alt="'+n+'">';b.onclick=()=>addOrn(n);tray.appendChild(b)});
+// colour wheel
+const wheel=document.getElementById('hueWheel'),wc=wheel.getContext('2d'),R=130;
+const img=wc.createImageData(260,260);
+for(let y=0;y<260;y++)for(let x=0;x<260;x++){const dx=x-R,dy=y-R,d=Math.hypot(dx,dy),i=(y*260+x)*4;if(d<=R){const c=hsv2hex((Math.atan2(dy,dx)/(2*Math.PI)+1)%1,d/R,1);img.data[i]=c>>16;img.data[i+1]=(c>>8)&255;img.data[i+2]=c&255;img.data[i+3]=255}}
+wc.putImageData(img,0,0);
+const bright=document.getElementById('treeBright'); bright.value=Math.round(st.hsv[2]*100);
+let recolor=()=>{};
+const pick=e=>{const r=wheel.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width*2-1,dy=(e.clientY-r.top)/r.height*2-1;st.hsv=[(Math.atan2(dy,dx)/(2*Math.PI)+1)%1,Math.min(1,Math.hypot(dx,dy)),st.hsv[2]];recolor();save()};
+wheel.addEventListener('pointerdown',e=>{wheel.setPointerCapture(e.pointerId);pick(e);wheel.onpointermove=pick});
+wheel.addEventListener('pointerup',()=>wheel.onpointermove=null);
+bright.oninput=()=>{st.hsv[2]=bright.value/100;recolor();save()};
+document.getElementById('treeClassic').onclick=()=>{st.hsv=[0.38,0.75,0.8];bright.value=80;recolor();save()};
+let addOrn=()=>{},clearOrn=()=>{};
+document.getElementById('ornClear').onclick=()=>clearOrn();
+bgBtns.forEach(b=>b.onclick=()=>{st.bg=b.dataset.bg;stage.style.backgroundImage='url('+st.bg+')';markBg();save()});
+
+let started=false;
+async function boot(){ if(started)return; started=true;
+ let THREE; try{THREE=await import('three')}catch(e){document.getElementById('treeLoad').textContent='Tree needs internet to load 🌧️';return}
+ document.getElementById('treeLoad').remove();
+ const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2)); stage.appendChild(renderer.domElement);
+ const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(40,0.8,0.1,60);
+ cam.position.set(0,3.7,13.5); cam.lookAt(0,3.7,0);
+ scene.add(new THREE.HemisphereLight(0xfff1dd,0x553322,1.1));
+ const sun=new THREE.DirectionalLight(0xffe2b8,1.6); sun.position.set(5,9,8); scene.add(sun);
+ const glow=new THREE.PointLight(0xffc477,18,16); glow.position.set(0,3.5,2.5); scene.add(glow);
+ const tree=new THREE.Group(); scene.add(tree);
+ const shadow=new THREE.Mesh(new THREE.CircleGeometry(2.7,32),new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.28}));
+ shadow.rotation.x=-Math.PI/2; shadow.position.y=.02; scene.add(shadow);
+ const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.4,.6,1.4,14),new THREE.MeshStandardMaterial({color:0x5a3a22,roughness:1}));
+ trunk.position.y=.7; tree.add(trunk);
+ // fluffy foliage: many soft puffs over cone tiers
+ const tiers=[[3.1,2.6,1.0],[2.5,2.4,2.3],[1.95,2.2,3.5],[1.4,2.0,4.6],[.85,1.6,5.6]];
+ const puffs=[]; let seed=7; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ tiers.forEach(([r,h,y0],ti)=>{const n=[620,480,360,260,150][ti];
+  for(let i=0;i<n;i++){const t=Math.pow(rnd(),.8),a=rnd()*6.283,rr=r*(1-t)*(.25+.85*Math.sqrt(rnd()));
+   const sz=(.34+rnd()*.3)*(1-ti*.08);puffs.push([Math.cos(a)*rr,y0+t*h,Math.sin(a)*rr,sz,.72+.4*rnd()+t*.12]);}});
+ const mat=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1});
+ const inst=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1,1),mat,puffs.length);
+ const M=new THREE.Matrix4(),C=new THREE.Color();
+ puffs.forEach((p,i)=>{M.compose(new THREE.Vector3(p[0],p[1],p[2]),new THREE.Quaternion(),new THREE.Vector3(p[3],p[3]*.85,p[3]));inst.setMatrixAt(i,M);inst.setColorAt(i,C.setScalar(Math.min(1.25,p[4])))});
+ tree.add(inst);
+ recolor=()=>{mat.color.setHex(hsv2hex(...st.hsv))}; recolor();
+ const star=new THREE.Mesh(new THREE.OctahedronGeometry(.45,0),new THREE.MeshStandardMaterial({color:0xffd24a,emissive:0xffaa00,emissiveIntensity:1.5}));
+ star.position.y=7.5;star.scale.set(1,1.2,.5);tree.add(star);
+ // fairy lights
+ const lights=[],lg=new THREE.SphereGeometry(.07,8,8),lc=[0xffe066,0xff7aa8,0x7fdcff,0xffffff];
+ for(let i=0;i<110;i++){const t=i/110,y=1.2+t*6,rad=(1-t)*3+.2,a=t*Math.PI*18;
+  const l=new THREE.Mesh(lg,new THREE.MeshBasicMaterial({color:lc[i%4]}));l.position.set(Math.cos(a)*rad,y,Math.sin(a)*rad);l.userData.o=i;tree.add(l);lights.push(l)}
+ // ornaments (sprites from the cutouts)
+ const tl=new THREE.TextureLoader(),tex={};
+ NAMES.forEach(n=>{tex[n]=tl.load('/ornaments/'+n+'.png');tex[n].colorSpace=THREE.SRGBColorSpace});
+ const sprites=[];
+ const place=o=>{const rad=Math.max(.3,(1-(o.y-1)/6.3)*3.15)+.15;const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex[o.n]}));
+  sp.scale.set(.95,.95*.9,1);sp.position.set(Math.cos(o.a)*rad,o.y,Math.sin(o.a)*rad);tree.add(sp);sprites.push(sp)};
+ st.orn.forEach(place);
+ addOrn=n=>{if(st.orn.length>=40)return;const o={n,y:1.5+rnd()*5,a:rnd()*6.283};st.orn.push(o);place(o);save()};
+ clearOrn=()=>{sprites.forEach(s=>tree.remove(s));sprites.length=0;st.orn=[];save()};
+ // drag to spin
+ let rot=0,vel=.003,drag=false,lx=0;
+ const cv=renderer.domElement;
+ cv.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;cv.setPointerCapture(e.pointerId)});
+ cv.addEventListener('pointermove',e=>{if(!drag)return;vel=(e.clientX-lx)*.01;rot+=vel;lx=e.clientX});
+ const up=()=>{drag=false}; cv.addEventListener('pointerup',up); cv.addEventListener('pointercancel',up);
+ const fit=()=>{const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()};
+ fit(); new ResizeObserver(fit).observe(stage);
+ let visible=true; new IntersectionObserver(([e])=>visible=e.isIntersecting).observe(stage);
+ const clock=new THREE.Clock();
+ (function loop(){requestAnimationFrame(loop); if(!visible)return; const t=clock.getElapsedTime();
+  if(!drag){vel+=(.003-vel)*.03;rot+=vel} tree.rotation.y=rot; star.rotation.y=t;
+  lights.forEach(l=>l.scale.setScalar(.75+.45*Math.sin(t*3+l.userData.o)));
+  renderer.render(scene,cam)})();
+}
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){boot();o.disconnect()}},{rootMargin:'200px'}).observe(stage);
+}
+
 </script>
 </body>
 </html>
-

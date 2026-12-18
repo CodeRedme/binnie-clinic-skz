@@ -1,33 +1,25 @@
 // Bump this on every deploy so the browser knows a new version exists.
 // Old caches (anything not matching CACHE_NAME) get wiped in 'activate' below.
-const CACHE_NAME = 'binnie-clinic-v23';
+const CACHE_NAME = 'binnie-clinic-v22';
 
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
   '/icon-192.png',
   '/icon-512.png',
   '/apple-touch-icon.png',
   '/manifest.json',
-  '/garden-config.js',
-  '/garden-assets/winter-village.png',
-  '/garden-assets/winter-street.png',
-  '/garden-assets/pink-snow-village.png',
-  '/garden-assets/cozy-fireplace.png',
-  '/garden-assets/ornament-wolfchan.png',
-  '/garden-assets/ornament-leebit.png',
-  '/garden-assets/ornament-dwaekki.png',
-  '/garden-assets/ornament-jiniret.png',
-  '/garden-assets/ornament-hanquokka.png',
-  '/garden-assets/ornament-bbokari.png',
-  '/garden-assets/ornament-puppym.png',
-  '/garden-assets/ornament-foxiny.png',
   '/bg-bunny.png',
   '/bg-penguin.png',
   '/bg-puppy.png',
   '/bg-piggy.png',
   '/stayid-card-preview.png',
-  '/stayid-card-bg.png'
+  '/stayid-card-bg.png',
+  '/tree-bg-fireplace-room.jpg',
+  '/tree-bg-townhouses.jpg',
+  '/tree-bg-snowstreet.jpg',
+  '/tree-bg-candyland.jpg',
+  '/tree-bg-pixel-cozy-room.jpg','/tree-bg-pixel-moon-town.jpg','/tree-bg-pixel-red-street.jpg','/tree-bg-pixel-candy-village.jpg',
+  '/ornaments/hanquokka.png','/ornaments/wolfchan.png','/ornaments/bbokari.png','/ornaments/leebit.png',
+  '/ornaments/puppym.png','/ornaments/jiniret.png','/ornaments/dwaekki.png','/ornaments/foxin.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -72,4 +64,3 @@ self.addEventListener('fetch', (event) => {
     caches.match(req).then((cached) => cached || fetch(req))
   );
 });
-

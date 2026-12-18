@@ -8,7 +8,7 @@ A cute, STAY-coded period & cycle diary — made for Stray Kids fans, named afte
 
 ## What it does
 
-Binnie Clinic is a lightweight period-tracking web app with a Stray Kids twist. The cycle diary stays on the user's device; optional community features use a separate backend only after it is configured.
+Binnie Clinic is a lightweight period-tracking web app with a Stray Kids twist. No sign-up, no backend, no ads — everything is stored locally on your own device.
 
 - 📅 **Log entries** — period start date, period length, cycle length, mood, symptoms, and notes
 - 🔮 **Cycle prediction** — estimates your next period based on your last logged entry
@@ -21,69 +21,50 @@ Binnie Clinic is a lightweight period-tracking web app with a Stray Kids twist. 
 - 👋 **Personal greeting** — the app takes your name and greets you around the site
 - 📖 **Help modal** — a no-pressure explainer on periods, cycles, and when to see a doctor
 - 📲 **Installable PWA** — works offline once installed, with automatic update prompts when a new version ships
-- 🌷 **STAY Garden** — seasonal ornament world with eight SKZOO collections, private gifts, opt-in display names, reporting, blocks, and a Supabase RLS setup
 
 ## Tech stack
 
-One HTML file, a CSS block, and vanilla JS — no build step or framework. Garden is an optional connected module; it is preview-only until its separate Supabase project is configured.
+Just one HTML file, one CSS block, and vanilla JS — no build step, no framework, no dependencies.
 
 - HTML / CSS / JavaScript
-- `localStorage` for cycle entries and preferences
-- Optional Supabase Auth and Postgres for Garden only
+- `localStorage` for all data (entries, name, theme — nothing ever leaves your device)
 - Service worker for offline support + PWA installability
 - Hosted on [Vercel](https://vercel.com)
 
 ## Running it locally
 
-Since there's no build step, serve the folder:
+Since there's no build step, you just need to serve the folder:
 
 ```bash
+git clone https://github.com/CodeRedme/binnie-clinic.git
+cd binnie-clinic
 npx serve .
 ```
 
-Then open the local URL. Opening `index.html` directly as a `file://` won't register the service worker.
+Then open the local URL it gives you. (Opening `index.html` directly as a `file://` won't register the service worker — serve it over `http://` or `https://`.)
+
+## Installing as an app
+
+Visit [binnie-clinic.vercel.app](https://binnie-clinic.vercel.app/) on your phone or desktop and use your browser's "Install app" / "Add to Home Screen" option. Once installed, it works offline and takes up about 269 KB of storage.
 
 ## Versioning & updates
 
-Every deploy bumps the cache version in `sw.js` (`CACHE_NAME`) and the version tag in `index.html` (`APP_VERSION`). When an older cached version is open and a new one ships, users see an update banner.
+Every deploy bumps the cache version in `sw.js` (`CACHE_NAME`) and the version tag in `index.html` (`APP_VERSION`). When you have an older cached version open and a new one ships, you'll see an "Update now" banner — tap it to refresh to the latest version.
 
-Current version in this creator build: **v2.2.0**
-
-### v2.2.0 — Home Calendar & Fluffy STAY Tree
-- 🏠 Removed Calendar from bottom navigation and placed the cycle calendar on Home immediately above “What’s bothering you today?”.
-- 🎄 Added a large layered fluffy tree, eight transparent SKZOO wreath ornaments, a color wheel, and four selectable winter room backgrounds.
-- 💾 Tree color and background save on the device and can sync to the anonymous Garden profile after applying the updated SQL migration.
-- 📷 Added the supplied winter scene and ornament artwork as local assets for offline use.
-
-### v2.1.0 — STAY Garden
-- 🌷 Added a permanent Garden tab with seasonal scenes, shared ornament display, and eight SKZOO collections.
-- 💌 Private recipient gifts with moderation-before-delivery, anonymous STAY codes, opt-in public attribution, reports, and blocking.
-- 🔒 Supabase migration applies server-side RLS, contact-info filters, submission limits, and moderator-only queue actions.
-- 🧪 Garden remains preview-only until a separate Supabase project and Turnstile CAPTCHA are configured. See `STAY-Garden-SETUP.md`; moderator review means notes are not end-to-end encrypted.
-
-### v2.0.0 — Period Care Upgrade
-- 🧭 Five-tab navigation for Home, Calendar, Log, Learn, and More; STAY ID and extras live under More.
-- 📅 Monthly calendar with logged bleeding days, saved diary entries, and clearly approximate cycle estimates.
-- 🩸 Daily flow levels, symptoms, mood, notes, and custom symptoms.
-- 📚 Searchable Health Library with teen-friendly answers, sources, safety guidance, and cycle education.
-- 📊 On-device symptom insights, prep checklist, diary search/edit/delete, JSON export/import, and print-ready visit summary.
-- ♿ Larger text, higher contrast, reduced motion, and offline status controls.
-- 🔒 Health entries and preferences remain in local browser storage.
-
-See `Binnie-Clinic-2.0-Research.md` for the evidence and search-volume limitations behind the health update.
+Current version: **v1.9.1**
 
 ### v1.9.0 — The STAY ID & Install Update
-- 🪪 STAY ID Card — fictional Binnie Clinic ID with name, photo & bias, front + back design, save as PNG or share
-- 📲 Install Binnie Clinic — native prompt and iOS Add to Home Screen instructions
+- 🪪 STAY ID Card — a fictional Binnie Clinic ID with name, photo & bias, front + back design, save as a printable PNG or share via the native share sheet
+- 📲 Install Binnie Clinic — install button with a native prompt on Android/desktop and step-by-step Add to Home Screen instructions on iOS
 
 ### v1.8.0 — The Little Reminder Update
-- 🔔 Smart Reminders — optional period / self-care / daily check-in notifications
-- 🐰 Dwaekki Reactions — reactions to visits, time, entries, and reminder settings
-- 🍓 Connect Corners — creator info, socials, and changelog
+- 🔔 Smart Reminders — optional, opt-in period / self-care / daily check-in notifications
+- 🐰 Dwaekki Reactions — Dwaekki now reacts to first visits, long absences, time of day, entries, and reminder settings
+- 🍓 Connect Corners — creator info, socials, and a "what's new" changelog
 
 ## Disclaimer
 
-This is a fan-made project and is **not affiliated with, endorsed by, or connected to JYP Entertainment or Stray Kids**. Health information is general guidance, not medical advice.
+This is a fan-made project and is **not affiliated with, endorsed by, or connected to JYP Entertainment or Stray Kids** in any way. Health information in the app is general guidance, not medical advice — for anything that worries you, please see a doctor or gynecologist.
 
 ## Credits
 
